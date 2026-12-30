@@ -1,4 +1,4 @@
-![X LAUNCHER](assets-banner.png)
+<p align="center"><img src="assets/logo.svg" alt="لوگوی ایکس لانچر" width="180"></p>
 
 # ایکس لانچر 1.0.0 — X GREEN VOID
 
@@ -20,9 +20,17 @@
 - مدیریت سرور با پینگ واقعی و اتصال سریع، مانیتور زنده CPU/RAM، ضبط بازی با FFmpeg، مدیریت دنیا و پشتیبان.
 - تنظیمات کامل و ماندگار.
 
-## نصب ویندوز
-`X-Launcher.jar` و `install.ps1` رو دانلود کن، روی `install.ps1` راست‌کلیک و Run with PowerShell. جاوا ۲۱ رو چک/نصب می‌کنه، میانبر دسکتاپ و استارت می‌سازه و برنامه رو باز می‌کنه.
-یا مستقیم: `java -jar X-Launcher.jar`
+## آموزش دانلود و نصب ویندوز
+📖 راهنمای کامل قدم‌به‌قدم با رفع اشکال: **[docs/download-guide.md](docs/download-guide.md)**
+
+۱. **دانلود:** فایل `X-Launcher-1.0.0.zip` رو دانلود و Extract کن (یا از گیت‌هاب Code → Download ZIP برای سورس). داخلش `X-Launcher.jar` و `install.ps1` هست.
+۲. **جاوا ۲۱:** نصب‌کننده خودش چک/نصبش می‌کنه؛ یا دستی: `winget install --id EclipseAdoptium.Temurin.21.JDK --scope user` و چک با `java -version`.
+۳. **نصب:** روی `install.ps1` راست‌کلیک و Run with PowerShell. برنامه رو کپی می‌کنه، میانبر دسکتاپ و استارت می‌سازه و بازش می‌کنه.
+   - یا مستقیم: `java -jar X-Launcher.jar`
+۴. **اجرای اول:** حساب آفلاین بساز یا با مایکروسافت و Client ID خودت وارد شو.
+۵. **نصب ماینکرفت:** نسخه‌ی **1.21.1** و Vanilla/Fabric رو انتخاب کن و نصب/بازی رو بزن؛ از سرور رسمی موجنگ با بررسی SHA1 و ادامه‌ی دانلود.
+۶. **بازی:** دکمه‌ی سبز «بازی کن» رو بزن؛ زمان بازی خودکار ثبت می‌شه.
+۷. **فروشگاه ماد:** از ۲۰۰ ماد کاتالوگ هر کدوم رو از داخل برنامه نصب کن؛ Sodium و Lithium و FerriteCore و ImmediatelyFast یک‌کلیکی‌ان.
 
 ## ساخت از سورس
 JDK 21 و Maven لازم است: `mvn -DskipTests package`

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="X LAUNCHER logo">
+  <defs>
+    <linearGradient id="xgrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00FF66"/>
+      <stop offset="1" stop-color="#16C75A"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- X GREEN VOID: black background, glowing green X -->
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="#101010"/>
+  <rect x="16" y="16" width="480" height="480" rx="96" fill="none" stroke="#16C75A" stroke-width="10"/>
+  <!-- pixel corners (Minecraft block hint) -->
+  <g fill="#16C75A" opacity="0.85">
+    <rect x="56" y="56" width="28" height="28"/>
+    <rect x="428" y="56" width="28" height="28"/>
+    <rect x="56" y="428" width="28" height="28"/>
+    <rect x="428" y="428" width="28" height="28"/>
+  </g>
+  <g filter="url(#glow)" stroke="url(#xgrad)" stroke-width="72" stroke-linecap="round">
+    <line x1="150" y1="140" x2="362" y2="372"/>
+    <line x1="362" y1="140" x2="150" y2="372"/>
+  </g>
+  <circle cx="256" cy="256" r="26" fill="#FF8A24"/>
+</svg>

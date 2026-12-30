@@ -1,4 +1,4 @@
-![X LAUNCHER](assets-banner.png)
+<p align="center"><img src="assets/logo.svg" alt="X LAUNCHER logo" width="180"></p>
 
 # X LAUNCHER 1.0.0 — X GREEN VOID
 
@@ -25,10 +25,17 @@ Professional Minecraft Java launcher for Windows 10/11. Persian RTL primary, Eng
 - **Worlds**: detect saves, backup/restore/import/export/delete with confirmation.
 - **Settings**: language, RAM, Java path, directories, Azure Client ID, mod catalog URL, animations/notifications/auto-update. Persisted in SQLite.
 
-## Install (Windows)
-1. Download `X-Launcher.jar` and `install.ps1`.
-2. Right-click `install.ps1` → Run with PowerShell. It checks/installs Java 21 (winget), copies the launcher, creates Desktop + Start Menu shortcuts and starts it.
-3. Or run directly: `java -jar X-Launcher.jar`
+## Download & Install Tutorial (Windows)
+📖 Full step-by-step guide with troubleshooting: **[docs/download-guide.md](docs/download-guide.md)** (Persian + English)
+
+1. **Download** `X-Launcher-1.0.0.zip` and extract it (or Code → Download ZIP on GitHub for the source). Inside you will find `X-Launcher.jar` and `install.ps1`.
+2. **Java 21**: the installer checks/installs it via winget, or run `winget install --id EclipseAdoptium.Temurin.21.JDK --scope user` and verify with `java -version`.
+3. **Install**: right-click `install.ps1` → Run with PowerShell. It copies the launcher to `%LOCALAPPDATA%\X-Launcher`, creates Desktop + Start Menu shortcuts and starts it.
+   - Or run directly: `java -jar X-Launcher.jar`
+4. **First launch**: create an offline profile, or sign in with Microsoft using your own Azure Client ID in Settings.
+5. **Install Minecraft**: pick **1.21.1** + Vanilla/Fabric and press install/play; files come from official Mojang servers with SHA1 verification and resume.
+6. **Play**: press the green PLAY button; playtime/sessions are tracked automatically.
+7. **Mod Store**: install any of the 200 catalog mods from inside the launcher (compatibility checked); Sodium, Lithium, FerriteCore and ImmediatelyFast are one-click.
 
 Uninstall: `uninstall.ps1` (game data in `%APPDATA%\.x-launcher` is kept).
 
