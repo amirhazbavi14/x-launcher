@@ -1,6 +1,6 @@
 # X LAUNCHER online installer - one command, downloads and installs everything
 $ErrorActionPreference = "Stop"
-Write-Host "X LAUNCHER online installer v1.0.1" -ForegroundColor Green
+Write-Host "X LAUNCHER online installer v1.0.2" -ForegroundColor Green
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
 $zipUrl = "https://muse.ai/files/1494609570405247/2802497983537490/369a4vzyivfgirxe311nq9mj/X-Launcher-1.0.0.zip"
@@ -55,7 +55,7 @@ function Get-JavaMajor {
   }
 }
 function Find-Javaw21 {
-  $roots = @("$env:LOCALAPPDATA\Programs\Eclipse Adoptium", "$env:ProgramFiles\Eclipse Adoptium")
+  $roots = @((Join-Path $dest "jdk21"), "$env:LOCALAPPDATA\Programs\Eclipse Adoptium", "$env:ProgramFiles\Eclipse Adoptium")
   foreach ($root in $roots) {
     if (-not (Test-Path $root)) { continue }
     $cands = Get-ChildItem -Path $root -Filter "javaw.exe" -Recurse -ErrorAction SilentlyContinue |
@@ -72,20 +72,59 @@ function Find-Javaw21 {
   }
   return $null
 }
+
+function Install-Java21Direct {
+  $jdkDir = Join-Path $dest "jdk21"
+  $existing = Get-ChildItem -Path $jdkDir -Filter "javaw.exe" -Recurse -ErrorAction SilentlyContinue | Select-Object -First 1
+  if ($existing) {
+    $javaExe = Join-Path $existing.Directory.FullName "java.exe"
+    if ((Test-Path $javaExe) -and (Get-JavaMajor $javaExe) -ge 21) { return $existing.FullName }
+  }
+  Write-Host "Downloading Temurin JDK 21 directly from Adoptium (no admin needed)..."
+  $jdkZip = Join-Path $env:TEMP "temurin-jdk21.zip"
+  $jdkExtract = Join-Path $env:TEMP "temurin-jdk21-extract"
+  $url = "https://api.adoptium.net/v3/binary/latest/21/ga/windows/x64/jdk/hotspot/normal/eclipse"
+  [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+  Invoke-WebRequest -Uri $url -OutFile $jdkZip -UseBasicParsing
+  if (Test-Path $jdkExtract) { Remove-Item $jdkExtract -Recurse -Force }
+  New-Item -ItemType Directory -Force $jdkExtract | Out-Null
+  Expand-Archive -Path $jdkZip -DestinationPath $jdkExtract -Force
+  $javawFound = Get-ChildItem -Path $jdkExtract -Filter "javaw.exe" -Recurse | Select-Object -First 1
+  if (-not $javawFound) { throw "javaw.exe not found in downloaded JDK 21" }
+  $jdkHome = Split-Path (Split-Path $javawFound.FullName)
+  if (Test-Path $jdkDir) { Remove-Item $jdkDir -Recurse -Force }
+  New-Item -ItemType Directory -Force $jdkDir | Out-Null
+  Copy-Item -Path (Join-Path $jdkHome "*") -Destination $jdkDir -Recurse -Force
+  Remove-Item $jdkZip -Force -ErrorAction SilentlyContinue
+  Remove-Item $jdkExtract -Recurse -Force -ErrorAction SilentlyContinue
+  $javawLocal = Join-Path $jdkDir "bin\javaw.exe"
+  $javaLocal = Join-Path $jdkDir "bin\java.exe"
+  if (-not (Test-Path $javawLocal)) { throw "JDK 21 extract failed: $javawLocal missing" }
+  if ((Get-JavaMajor $javaLocal) -lt 21) { throw "Downloaded JDK is not version 21" }
+  Write-Host "Java 21 saved to $jdkDir"
+  return $javawLocal
+}
 $javaMajor = Get-JavaMajor
 Write-Host "Detected Java major version: $javaMajor"
 if ($javaMajor -lt 21) {
   Write-Host "Java 21 is required. Installing Temurin JDK 21 via winget..."
   $winget = Get-Command winget -ErrorAction SilentlyContinue
-  if (-not $winget) { throw "winget not found. Install Java 21 from https://adoptium.net then run this command again." }
-  $prev = $ErrorActionPreference
-  $ErrorActionPreference = "Continue"
-  winget install --id EclipseAdoptium.Temurin.21.JDK --scope user --accept-source-agreements --accept-package-agreements
-  $ErrorActionPreference = $prev
-  $env:Path = [Environment]::GetEnvironmentVariable("Path", "Machine") + ";" + [Environment]::GetEnvironmentVariable("Path", "User")
+  if ($winget) {
+    $prev = $ErrorActionPreference
+    $ErrorActionPreference = "Continue"
+    winget install --id EclipseAdoptium.Temurin.21.JDK --scope user --accept-source-agreements --accept-package-agreements
+    $ErrorActionPreference = $prev
+    $env:Path = [Environment]::GetEnvironmentVariable("Path", "Machine") + ";" + [Environment]::GetEnvironmentVariable("Path", "User")
+  } else {
+    Write-Host "winget not found; using direct JDK download instead."
+  }
 }
 $javaw = Find-Javaw21
-if (-not $javaw) { throw "Java 21 javaw.exe not found after install. Restart PowerShell and run the command again." }
+if (-not $javaw) {
+  Write-Host "winget did not provide Java 21. Falling back to direct download..."
+  $javaw = Install-Java21Direct
+}
+if (-not $javaw) { throw "Java 21 javaw.exe not found. Check your internet and run the command again." }
 Write-Host "Java OK: $javaw"
 
 # 4) Desktop + Start Menu shortcuts named X LAUNCHER
