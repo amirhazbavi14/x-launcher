@@ -7,7 +7,7 @@
 Professional Minecraft Java launcher for Windows 10/11. Persian RTL primary, English toggle. Black/green gaming theme (`#101010`, `#16C75A`, `#00FF66`, `#FF8A24`).
 
 
-<p align="center"><a href="https://muse.ai/files/1494609570405247/2802497983537490/369a4vzyivfgirxe311nq9mj/X-Launcher-1.0.0.zip"><img src="https://img.shields.io/badge/%E2%AC%87%20Download%20X%20LAUNCHER%201.0.0-16C75A?style=for-the-badge" alt="Download X LAUNCHER 1.0.0"></a></p>
+<p align="center"><a href="" alt="Download X LAUNCHER 1.0.0"></a></p>
 
 > **Direct download:** [https://muse.ai/files/1494609570405247/2802497983537490/369a4vzyivfgirxe311nq9mj/X-Launcher-1.0.0.zip](https://muse.ai/files/1494609570405247/2802497983537490/369a4vzyivfgirxe311nq9mj/X-Launcher-1.0.0.zip) — one click, ready-to-run ZIP (JAR + installer). Link expires **2027-01-01**; after that use Code → Download ZIP or build from source.
 
