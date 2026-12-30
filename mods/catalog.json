@@ -1,0 +1,7160 @@
+{
+ "generated": "2026-12-30T19:55:45.859471+00:00",
+ "source": "Modrinth API",
+ "count": 200,
+ "mods": [
+  {
+   "id": "P7dR8mSH",
+   "slug": "fabric-api",
+   "title": "Fabric API",
+   "description": "Lightweight and modular API providing common hooks and intercompatibility measures utilized by mods using the Fabric toolchain.",
+   "author": "modmuss50",
+   "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png",
+   "downloads": 310546975,
+   "categories": [
+    "fabric",
+    "library"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "gameVersions": [
+    "26.4-snapshot-3",
+    "26.4-snapshot-4",
+    "26.4-snapshot-5",
+    "26.4-snapshot-6",
+    "26.4-snapshot-7",
+    "26.4-snapshot-8",
+    "26.4.1",
+    "26.4.1-rc-1",
+    "26.4.1-rc-2",
+    "26.4.1-rc-3",
+    "26.4.1-rc-4",
+    "26w14a"
+   ],
+   "modrinth": "https://modrinth.com/mod/fabric-api"
+  },
+  {
+   "id": "AANobbMI",
+   "slug": "sodium",
+   "title": "Sodium",
+   "description": "A high-performance rendering engine replacement for Minecraft, which greatly improves frame rates and reduces micro-stutter.",
+   "author": "jellysquid3",
+   "icon": "https://cdn.modrinth.com/data/AANobbMI/295862f4724dc3f78df3447ad6072b2dcd3ef0c9_96.webp",
+   "downloads": 271916430,
+   "categories": [
+    "fabric",
+    "neoforge",
+    "optimization",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.2-rc-1",
+    "26.2-rc-2",
+    "26.3",
+    "26.3-rc-1",
+    "26.3-rc-2",
+    "26.4",
+    "26.4-rc-2",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/sodium"
+  },
+  {
+   "id": "YL57xq9U",
+   "slug": "iris",
+   "title": "Iris Shaders",
+   "description": "A modern shader pack loader for Minecraft intended to be compatible with existing OptiFine shader packs",
+   "author": "coderbot",
+   "icon": "https://cdn.modrinth.com/data/YL57xq9U/18d0e7f076d3d6ed5bedd472b853909aac5da202_96.webp",
+   "downloads": 207187580,
+   "categories": [
+    "decoration",
+    "fabric",
+    "neoforge",
+    "optimization",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/iris"
+  },
+  {
+   "id": "NNAgCjsB",
+   "slug": "entityculling",
+   "title": "Entity Culling",
+   "description": "Using async path-tracing to hide Block-/Entities that are not visible",
+   "author": "tr7zw",
+   "icon": "https://cdn.modrinth.com/data/NNAgCjsB/7873452d6cede4daed12da3d7d8c193ab88b4fd6_96.webp",
+   "downloads": 205396827,
+   "categories": [
+    "babric",
+    "fabric",
+    "forge",
+    "neoforge",
+    "optimization",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.9",
+    "1.7.10",
+    "1.8.8",
+    "1.8.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1",
+    "b1.7.3"
+   ],
+   "modrinth": "https://modrinth.com/mod/entityculling"
+  },
+  {
+   "id": "9s6osm5g",
+   "slug": "cloth-config",
+   "title": "Cloth Config API",
+   "description": "Configuration Library for Minecraft Mods",
+   "author": "shedaniel",
+   "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp",
+   "downloads": 200004862,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "23w31a",
+    "24w09a",
+    "24w14a",
+    "24w14potato",
+    "24w36a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/cloth-config"
+  },
+  {
+   "id": "uXXizFIs",
+   "slug": "ferrite-core",
+   "title": "FerriteCore",
+   "description": "Memory usage optimizations",
+   "author": "malte0811",
+   "icon": "https://cdn.modrinth.com/data/uXXizFIs/222a126f26f8f9ae1eb339f3b767677f18bff31f_96.webp",
+   "downloads": 179822518,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "optimization",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/ferrite-core"
+  },
+  {
+   "id": "mOgUt4GM",
+   "slug": "modmenu",
+   "title": "Mod Menu",
+   "description": "Adds a mod menu to view the list of mods you have installed.",
+   "author": "Prospector",
+   "icon": "https://cdn.modrinth.com/data/mOgUt4GM/5a20ed1450a0e1e79a1fe04e61bb4e5878bf1d20.png",
+   "downloads": 173710831,
+   "categories": [
+    "fabric",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "gameVersions": [
+    "26.3",
+    "26.3-rc-1",
+    "26.3-snapshot-5",
+    "26.4",
+    "26.4-pre-2",
+    "26.4-rc-1",
+    "26.4-snapshot-1",
+    "26.4-snapshot-3",
+    "26.4-snapshot-6",
+    "26.4-snapshot-8",
+    "26.4-snapshot-9",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/modmenu"
+  },
+  {
+   "id": "gvQqBUqZ",
+   "slug": "lithium",
+   "title": "Lithium",
+   "description": "No-compromises game logic optimization mod, useful for both single-player games and multi-player servers.",
+   "author": "jellysquid3",
+   "icon": "https://cdn.modrinth.com/data/gvQqBUqZ/bcc8686c13af0143adf4285d741256af824f70b7_96.webp",
+   "downloads": 156497807,
+   "categories": [
+    "fabric",
+    "neoforge",
+    "optimization",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/lithium"
+  },
+  {
+   "id": "5ZwdcRci",
+   "slug": "immediatelyfast",
+   "title": "ImmediatelyFast",
+   "description": "Speed up immediate mode rendering in Minecraft",
+   "author": "RaphiMC",
+   "icon": "https://cdn.modrinth.com/data/5ZwdcRci/e57b6b451425692ac17ad322d5e14bea686a383a_96.webp",
+   "downloads": 149370795,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "optimization",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/immediatelyfast"
+  },
+  {
+   "id": "1eAoo2KR",
+   "slug": "yacl",
+   "title": "YetAnotherConfigLib (YACL)",
+   "description": "A builder-based configuration library for Minecraft!",
+   "author": "isxander",
+   "icon": "https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp",
+   "downloads": 144510894,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "management",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "26.1.2",
+    "26.2",
+    "26.2-snapshot-2",
+    "26.3",
+    "26.3-snapshot-1",
+    "26.4",
+    "26.4-pre-1",
+    "26.4-snapshot-1",
+    "26.4-snapshot-2",
+    "26.4-snapshot-3",
+    "26.4-snapshot-7",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/yacl"
+  },
+  {
+   "id": "Ha28R6CL",
+   "slug": "fabric-language-kotlin",
+   "title": "Fabric Language Kotlin",
+   "description": "This is a mod that enables usage of the Kotlin programming language for Fabric mods.",
+   "author": "modmuss50",
+   "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp",
+   "downloads": 139715962,
+   "categories": [
+    "fabric",
+    "library"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "gameVersions": [
+    "22w11a",
+    "22w12a",
+    "22w13a",
+    "22w13oneblockatatime",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1",
+    "3D-Shareware-v1.34"
+   ],
+   "modrinth": "https://modrinth.com/mod/fabric-language-kotlin"
+  },
+  {
+   "id": "1bokaNcj",
+   "slug": "xaeros-minimap",
+   "title": "Xaero's Minimap",
+   "description": "Displays a map of the nearby world terrain, players, mobs, entities in the corner of your screen. Lets you create waypoints which help you find the locations you've marked.",
+   "author": "thexaero",
+   "icon": "https://cdn.modrinth.com/data/1bokaNcj/354080f65407e49f486fcf9c4580e82c45ae63b8_96.webp",
+   "downloads": 127274568,
+   "categories": [
+    "adventure",
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "transportation",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.9",
+    "1.7.10",
+    "1.8.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.3-rc-2",
+    "26.3-rc-3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/xaeros-minimap"
+  },
+  {
+   "id": "OhduvhIc",
+   "slug": "veinminer",
+   "title": "VeinMiner",
+   "description": "Mine the whole vein on mining a single ore/block. Make the tedious mining experience to something satisfying and fun! FTB Ultimine alternative",
+   "author": "Miraculixx",
+   "icon": "https://cdn.modrinth.com/data/OhduvhIc/5ea1f538e66ee4d4e5e571ad952cba0e06e0bd5c.png",
+   "downloads": 119358132,
+   "categories": [
+    "bukkit",
+    "datapack",
+    "equipment",
+    "fabric",
+    "folia",
+    "forge",
+    "game-mechanics",
+    "neoforge",
+    "paper",
+    "purpur",
+    "quilt",
+    "spigot",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/veinminer"
+  },
+  {
+   "id": "BVzZfTc1",
+   "slug": "entitytexturefeatures",
+   "title": "[ETF] Entity Texture Features",
+   "description": "Emissive, Random & Custom texture support for entities in resourcepacks just like Optifine but for Fabric",
+   "author": "Traben",
+   "icon": "https://cdn.modrinth.com/data/BVzZfTc1/af683d206d50b05258d865b0d6e4aa2f2cee12f2_96.webp",
+   "downloads": 119277702,
+   "categories": [
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.8",
+    "1.21.9",
+    "22w11a",
+    "22w12a",
+    "24w46a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/entitytexturefeatures"
+  },
+  {
+   "id": "PtjYWJkn",
+   "slug": "sodium-extra",
+   "title": "Sodium Extra",
+   "description": "A Sodium addon that adds features that shouldn't be in Sodium.",
+   "author": "FlashyReese",
+   "icon": "https://cdn.modrinth.com/data/PtjYWJkn/0df4fb22a11e1dcb5e83cb0aadd275b571aca7a9_96.webp",
+   "downloads": 115489280,
+   "categories": [
+    "cursed",
+    "fabric",
+    "neoforge",
+    "optimization",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4-rc-2",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/sodium-extra"
+  },
+  {
+   "id": "lhGA9TYQ",
+   "slug": "architectury-api",
+   "title": "Architectury API",
+   "description": "An intermediary api aimed to ease developing multiplatform mods.",
+   "author": "shedaniel",
+   "icon": "https://cdn.modrinth.com/data/lhGA9TYQ/05fe3a61c28faaccaec3533b92e1b321edde7bf6_96.webp",
+   "downloads": 115449958,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "24w09a",
+    "24w12a",
+    "24w14a",
+    "24w14potato",
+    "24w40a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/architectury-api"
+  },
+  {
+   "id": "4I1XuqiY",
+   "slug": "entity-model-features",
+   "title": "[EMF] Entity Model Features",
+   "description": "EMF is an, OptiFine format, Custom Entity Model replacement mod available for Fabric and Forge.",
+   "author": "Traben",
+   "icon": "https://cdn.modrinth.com/data/4I1XuqiY/6e5bbd0d06b1741bfdab6c0cfab6de8fdaf0064c_96.webp",
+   "downloads": 113027476,
+   "categories": [
+    "fabric",
+    "forge",
+    "mobs",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "24w46a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/entity-model-features"
+  },
+  {
+   "id": "NcUtCpym",
+   "slug": "xaeros-world-map",
+   "title": "Xaero's World Map",
+   "description": "Adds a full screen world map which shows you what you have explored in the world. Works great together with Xaero's Minimap.",
+   "author": "thexaero",
+   "icon": "https://cdn.modrinth.com/data/NcUtCpym/354080f65407e49f486fcf9c4580e82c45ae63b8_96.webp",
+   "downloads": 111956939,
+   "categories": [
+    "adventure",
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "transportation",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.9",
+    "1.7.10",
+    "1.8.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.3-rc-2",
+    "26.3-rc-3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/xaeros-world-map"
+  },
+  {
+   "id": "EsAfCjCV",
+   "slug": "appleskin",
+   "title": "AppleSkin",
+   "description": "Food/hunger-related HUD improvements",
+   "author": "squeek502",
+   "icon": "https://cdn.modrinth.com/data/EsAfCjCV/icon.png",
+   "downloads": 105654769,
+   "categories": [
+    "fabric",
+    "food",
+    "forge",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "24w14potato",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/appleskin"
+  },
+  {
+   "id": "MPCX6s5C",
+   "slug": "not-enough-animations",
+   "title": "Not Enough Animations",
+   "description": "Bringing first-person animations to the third-person",
+   "author": "tr7zw",
+   "icon": "https://cdn.modrinth.com/data/MPCX6s5C/b97fd5f7a893165052408b747286d6eb38d57abb_96.webp",
+   "downloads": 100070724,
+   "categories": [
+    "adventure",
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/not-enough-animations"
+  },
+  {
+   "id": "Bh37bMuy",
+   "slug": "reeses-sodium-options",
+   "title": "Reese's Sodium Options",
+   "description": "Alternative Options Menu for Sodium",
+   "author": "FlashyReese",
+   "icon": "https://cdn.modrinth.com/data/Bh37bMuy/icon.png",
+   "downloads": 94377024,
+   "categories": [
+    "fabric",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "22w43a",
+    "22w44a",
+    "22w45a",
+    "22w46a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4-rc-2",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/reeses-sodium-options"
+  },
+  {
+   "id": "u6dRKJwZ",
+   "slug": "jei",
+   "title": "Just Enough Items (JEI)",
+   "description": "View Items and Recipes",
+   "author": "mezz",
+   "icon": "https://cdn.modrinth.com/data/u6dRKJwZ/4a3f18ac0d096c9f8e9176984c44be4e58f94c89_96.webp",
+   "downloads": 91132759,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.8",
+    "1.8.8",
+    "1.8.9",
+    "1.9",
+    "1.9.4",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/jei"
+  },
+  {
+   "id": "zV5r3pPn",
+   "slug": "3dskinlayers",
+   "title": "3D Skin Layers",
+   "description": "Render the player skin layer in 3d!",
+   "author": "tr7zw",
+   "icon": "https://cdn.modrinth.com/data/zV5r3pPn/ff7010d4ec0275609866c8b0f603b25e25949c08_96.webp",
+   "downloads": 90148125,
+   "categories": [
+    "adventure",
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "1.8.8",
+    "1.8.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/3dskinlayers"
+  },
+  {
+   "id": "dxa0Bm8m",
+   "slug": "veinminer-client",
+   "title": "VeinMiner Hotkey",
+   "description": "Veinminer Addon - Use a hotkey to veinmine with a dynamic crosshair & block highlighting",
+   "author": "Miraculixx",
+   "icon": "https://cdn.modrinth.com/data/dxa0Bm8m/3cfaaf9dcd74090bf78a03650ee43bf864d21ea5_96.webp",
+   "downloads": 89902124,
+   "categories": [
+    "equipment",
+    "fabric",
+    "game-mechanics",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/veinminer-client"
+  },
+  {
+   "id": "nmDcB62a",
+   "slug": "modernfix",
+   "title": "ModernFix",
+   "description": "All-in-one mod that improves performance, reduces memory usage, and fixes many bugs. Compatible with all your favorite performance mods!",
+   "author": "embeddedt",
+   "icon": "https://cdn.modrinth.com/data/nmDcB62a/2af94de5e08ae54567ee86b968fc7ce076d9fee5_96.webp",
+   "downloads": 89119097,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "optimization",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.4",
+    "23w31a",
+    "23w32a",
+    "23w33a",
+    "23w42a",
+    "23w43a",
+    "23w45a",
+    "24w04a",
+    "24w09a",
+    "24w14a",
+    "26.1",
+    "26.1.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/modernfix"
+  },
+  {
+   "id": "1IjD5062",
+   "slug": "continuity",
+   "title": "Continuity",
+   "description": "A Minecraft mod that allows for efficient connected textures",
+   "author": "Pepper_Bell",
+   "icon": "https://cdn.modrinth.com/data/1IjD5062/icon.png",
+   "downloads": 84728121,
+   "categories": [
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/continuity"
+  },
+  {
+   "id": "8BmcQJ2H",
+   "slug": "geckolib",
+   "title": "Geckolib",
+   "description": "A 3D animation library for entities, blocks, items, armor, and more!",
+   "author": "Gecko",
+   "icon": "https://cdn.modrinth.com/data/8BmcQJ2H/012d1aadbc754995de66e8c149a56aa10b63fe05_96.webp",
+   "downloads": 83631831,
+   "categories": [
+    "fabric",
+    "forge",
+    "game-mechanics",
+    "library",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "22w42a",
+    "26.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/geckolib"
+  },
+  {
+   "id": "eXts2L7r",
+   "slug": "placeholder-api",
+   "title": "Text Placeholder API",
+   "description": "Placeholder and Text manipulation library for your Minecraft mods.",
+   "author": "Patbox",
+   "icon": "https://cdn.modrinth.com/data/eXts2L7r/e9c9990896e6422bffc5f73d2c41b8f077348f83.png",
+   "downloads": 83050832,
+   "categories": [
+    "fabric",
+    "library",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "gameVersions": [
+    "26.1-pre-3",
+    "26.1-snapshot-7",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.2-pre-1",
+    "26.3",
+    "26.3-pre-3",
+    "26.4",
+    "26.4-rc-1",
+    "26.4.1",
+    "26w14a"
+   ],
+   "modrinth": "https://modrinth.com/mod/placeholder-api"
+  },
+  {
+   "id": "9eGKb6K1",
+   "slug": "simple-voice-chat",
+   "title": "Simple Voice Chat",
+   "description": "A working voice chat in Minecraft!",
+   "author": "henkelmax",
+   "icon": "https://cdn.modrinth.com/data/9eGKb6K1/icon.png",
+   "downloads": 82600525,
+   "categories": [
+    "adventure",
+    "bukkit",
+    "bungeecord",
+    "fabric",
+    "folia",
+    "forge",
+    "neoforge",
+    "paper",
+    "purpur",
+    "quilt",
+    "social",
+    "spigot",
+    "utility",
+    "velocity",
+    "waterfall"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "26.4-rc-2",
+    "26.4-snapshot-1",
+    "26.4-snapshot-10",
+    "26.4-snapshot-2",
+    "26.4-snapshot-3",
+    "26.4-snapshot-4",
+    "26.4-snapshot-5",
+    "26.4-snapshot-6",
+    "26.4-snapshot-7",
+    "26.4-snapshot-8",
+    "26.4.1",
+    "26w14a"
+   ],
+   "modrinth": "https://modrinth.com/mod/simple-voice-chat"
+  },
+  {
+   "id": "51shyZVL",
+   "slug": "moreculling",
+   "title": "More Culling",
+   "description": "A mod that changes how multiple types of culling are handled in order to improve performance",
+   "author": "FX",
+   "icon": "https://cdn.modrinth.com/data/51shyZVL/c51b07193b56e952269ef50101d12aecba2b4747_96.webp",
+   "downloads": 81894670,
+   "categories": [
+    "fabric",
+    "library",
+    "neoforge",
+    "optimization",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "21w44a",
+    "22w03a",
+    "22w05a",
+    "22w06a",
+    "22w07a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/moreculling"
+  },
+  {
+   "id": "nvQzSEkH",
+   "slug": "jade",
+   "title": "Jade 🔍",
+   "description": "Shows information about what you are looking at. (Hwyla/Waila fork for Minecraft 1.16+)",
+   "author": "Snownee",
+   "icon": "https://cdn.modrinth.com/data/nvQzSEkH/b04217bc2b7dc524c4d12f81ff42cc1cefb9b0fc_96.webp",
+   "downloads": 78655575,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "26.2-rc-1",
+    "26.2-rc-2",
+    "26.3",
+    "26.3-pre-3",
+    "26.3-rc-1",
+    "26.3-rc-2",
+    "26.3-rc-3",
+    "26.4",
+    "26.4-rc-1",
+    "26.4-rc-2",
+    "26.4.1",
+    "26w14a"
+   ],
+   "modrinth": "https://modrinth.com/mod/jade"
+  },
+  {
+   "id": "w7ThoJFB",
+   "slug": "zoomify",
+   "title": "Zoomify (Zoom)",
+   "description": "A zoom mod with infinite customizability.",
+   "author": "isxander",
+   "icon": "https://cdn.modrinth.com/data/w7ThoJFB/e2de67a0bfb9e8aa2347982ab3ec5463f26cca31_96.webp",
+   "downloads": 77736968,
+   "categories": [
+    "fabric",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4-snapshot-1",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/zoomify"
+  },
+  {
+   "id": "LQ3K71Q1",
+   "slug": "dynamic-fps",
+   "title": "Dynamic FPS",
+   "description": "Reduce resource usage while Minecraft is in the background, idle, or on battery.",
+   "author": "juliand665",
+   "icon": "https://cdn.modrinth.com/data/LQ3K71Q1/5056368d0d87c1a9f3efead0cb48ab39a4ea87bf_96.webp",
+   "downloads": 77374852,
+   "categories": [
+    "fabric",
+    "forge",
+    "management",
+    "neoforge",
+    "optimization",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "25w17a",
+    "25w18a",
+    "25w19a",
+    "25w20a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1",
+    "26w14a"
+   ],
+   "modrinth": "https://modrinth.com/mod/dynamic-fps"
+  },
+  {
+   "id": "e0M1UDsY",
+   "slug": "collective",
+   "title": "Collective",
+   "description": "🎓 Collective is a shared library with common code for all of Serilum's mods.",
+   "author": "Serilum",
+   "icon": "https://cdn.modrinth.com/data/e0M1UDsY/f5e4fe9ac298e2c14591920d6bda937c566accd0_96.webp",
+   "downloads": 76121275,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/collective"
+  },
+  {
+   "id": "ohNO6lps",
+   "slug": "forge-config-api-port",
+   "title": "Forge Config API Port",
+   "description": "NeoForge's & Forge's config systems provided to other modding ecosystems. Designed for a multiloader architecture.",
+   "author": "Fuzs",
+   "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp",
+   "downloads": 76109622,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/forge-config-api-port"
+  },
+  {
+   "id": "Wq5SjeWM",
+   "slug": "fancymenu",
+   "title": "FancyMenu",
+   "description": "Customize Minecraft's menus with ease!",
+   "author": "Keksuccino",
+   "icon": "https://cdn.modrinth.com/data/Wq5SjeWM/e4e82d028244a1326e6d346bf5b5336140576bb9_96.webp",
+   "downloads": 73452009,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.11",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/fancymenu"
+  },
+  {
+   "id": "QAGBst4M",
+   "slug": "puzzles-lib",
+   "title": "Puzzles Lib",
+   "description": "Why is it called Puzzles? That's the puzzle.",
+   "author": "Fuzs",
+   "icon": "https://cdn.modrinth.com/data/QAGBst4M/c78216c61f65b6ce82593e4e92e9c358402bb524_96.webp",
+   "downloads": 70244127,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/puzzles-lib"
+  },
+  {
+   "id": "J81TRJWm",
+   "slug": "konkrete",
+   "title": "Konkrete",
+   "description": "Just another boring library mod.",
+   "author": "Keksuccino",
+   "icon": "https://cdn.modrinth.com/data/J81TRJWm/f27c753fd9ec7944b49f4fe2d7cfd32527340183_96.webp",
+   "downloads": 69361586,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.11",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/konkrete"
+  },
+  {
+   "id": "aC3cM3Vq",
+   "slug": "mouse-tweaks",
+   "title": "Mouse Tweaks",
+   "description": "Enhances inventory management by adding various functions to the mouse buttons. ",
+   "author": "YaLTeR",
+   "icon": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
+   "downloads": 69222895,
+   "categories": [
+    "fabric",
+    "forge",
+    "modloader",
+    "neoforge",
+    "storage",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1",
+    "b1.7.3"
+   ],
+   "modrinth": "https://modrinth.com/mod/mouse-tweaks"
+  },
+  {
+   "id": "MBAkmtvl",
+   "slug": "balm",
+   "title": "Balm",
+   "description": "Abstraction Layer for Multi-Loader Mods",
+   "author": "BlayTheNinth",
+   "icon": "https://cdn.modrinth.com/data/MBAkmtvl/285b7bcfd6e525c043e640b08f3efc0cde90f7dd_96.webp",
+   "downloads": 68564596,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/balm"
+  },
+  {
+   "id": "yBW8D80W",
+   "slug": "lambdynamiclights",
+   "title": "LambDynamicLights - Dynamic Lights",
+   "description": "Adds dynamic lights to Minecraft as the most feature-complete and optimized dynamic lighting mod.",
+   "author": "LambdAurora",
+   "icon": "https://cdn.modrinth.com/data/yBW8D80W/d4f5c3ff8df7caf024178b04eca6d69f95979cfe_96.webp",
+   "downloads": 68482388,
+   "categories": [
+    "adventure",
+    "decoration",
+    "fabric",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "26.1-rc-1",
+    "26.1-rc-2",
+    "26.1-rc-3",
+    "26.1-snapshot-6",
+    "26.1.1",
+    "26.1.1-rc-1",
+    "26.1.2",
+    "26.2",
+    "26.2-rc-2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/lambdynamiclights"
+  },
+  {
+   "id": "qQyHxfxd",
+   "slug": "no-chat-reports",
+   "title": "No Chat Reports",
+   "description": "Makes chat unreportable (where possible)",
+   "author": "Aizistral",
+   "icon": "https://cdn.modrinth.com/data/qQyHxfxd/0a88ddeb37b96a2a9e514db545253012368fe924.png",
+   "downloads": 65183133,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "social",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "22w44a",
+    "22w46a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/no-chat-reports"
+  },
+  {
+   "id": "qyVF9oeo",
+   "slug": "sound-physics-remastered",
+   "title": "Sound Physics Remastered",
+   "description": "A Minecraft mod that provides realistic sound attenuation, reverberation, and absorption through blocks.",
+   "author": "henkelmax",
+   "icon": "https://cdn.modrinth.com/data/qyVF9oeo/798fbfae58ec95ad51f3e1d522b43227306c326c.png",
+   "downloads": 60321370,
+   "categories": [
+    "adventure",
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/sound-physics-remastered"
+  },
+  {
+   "id": "OsZiaDHq",
+   "slug": "creativecore",
+   "title": "CreativeCore",
+   "description": "A core mod",
+   "author": "creativemd",
+   "icon": "https://cdn.modrinth.com/data/OsZiaDHq/4953ecd3c0c8b185b2a56d64cdb104b03f3e5038_96.webp",
+   "downloads": 58982723,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/creativecore"
+  },
+  {
+   "id": "ordsPcFz",
+   "slug": "kotlin-for-forge",
+   "title": "Kotlin for Forge",
+   "description": "Adds a Kotlin language loader and provides some optional utilities.",
+   "author": "thedarkcolour",
+   "icon": "https://cdn.modrinth.com/data/ordsPcFz/064b8f129b776eb303f7f8b1a610e21d153c74b9_96.webp",
+   "downloads": 57509666,
+   "categories": [
+    "forge",
+    "library",
+    "neoforge"
+   ],
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4"
+   ],
+   "modrinth": "https://modrinth.com/mod/kotlin-for-forge"
+  },
+  {
+   "id": "Wb5oqrBJ",
+   "slug": "chat-heads",
+   "title": "Chat Heads",
+   "description": "See who you're chatting with!",
+   "author": "dzwdz",
+   "icon": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+   "downloads": 56269822,
+   "categories": [
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge",
+    "social"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/chat-heads"
+  },
+  {
+   "id": "CVT4pFB2",
+   "slug": "melody",
+   "title": "Melody",
+   "description": "OpenAL-based library mod for playing background music.",
+   "author": "Keksuccino",
+   "icon": "https://cdn.modrinth.com/data/CVT4pFB2/87ac2562f06b104c827d322b4b937bad8fac5fbc_96.webp",
+   "downloads": 56133592,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.11",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/melody"
+  },
+  {
+   "id": "ccKDOlHs",
+   "slug": "owo-lib",
+   "title": "oωo (owo-lib)",
+   "description": "A general utility, GUI and config library for modding on Fabric and Quilt",
+   "author": "glisco",
+   "icon": "https://cdn.modrinth.com/data/ccKDOlHs/42c9fe358c72dd5afda078271c574c325e963d19_96.webp",
+   "downloads": 53718989,
+   "categories": [
+    "fabric",
+    "library",
+    "neoforge",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.3",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "21w43a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/owo-lib"
+  },
+  {
+   "id": "g96Z4WVZ",
+   "slug": "badoptimizations",
+   "title": "BadOptimizations",
+   "description": "Optimization mod that focuses on things other than rendering",
+   "author": "thosea",
+   "icon": "",
+   "downloads": 52428396,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "optimization"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4-pre-2",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/badoptimizations"
+  },
+  {
+   "id": "k2ZPuTBm",
+   "slug": "essential",
+   "title": "Essential Mod",
+   "description": "Enhance your Minecraft with one simple mod. Host worlds for free, chat with friends, and so much more!",
+   "author": "SparkUniverse",
+   "icon": "https://cdn.modrinth.com/data/k2ZPuTBm/7f7ac7cf2a46d5f02e9644372c44b3095ad61ffb_96.webp",
+   "downloads": 52078433,
+   "categories": [
+    "fabric",
+    "forge",
+    "management",
+    "neoforge",
+    "social",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "1.8.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/essential"
+  },
+  {
+   "id": "uy4Cnpcm",
+   "slug": "bookshelf-lib",
+   "title": "Bookshelf",
+   "description": "An open source library for other mods!",
+   "author": "Darkhax",
+   "icon": "https://cdn.modrinth.com/data/uy4Cnpcm/002e73d916fb63c9c85e212ac47fde4ef9c4a65f.png",
+   "downloads": 51532068,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.1",
+    "1.7.10",
+    "1.8.9",
+    "1.9",
+    "1.9.4",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/bookshelf-lib"
+  },
+  {
+   "id": "hYykXjDp",
+   "slug": "fzzy-config",
+   "title": "Fzzy Config",
+   "description": "Config API with automatic GUIs, powerful validation options, server-client sync, and more!",
+   "author": "fzzyhmstrs",
+   "icon": "https://cdn.modrinth.com/data/hYykXjDp/11f469b1bf1f201a95c2e3ddc09ca47d85c3ed53.png",
+   "downloads": 48594054,
+   "categories": [
+    "fabric",
+    "forge",
+    "game-mechanics",
+    "library",
+    "neoforge",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "24w20a",
+    "24w21a",
+    "24w21b",
+    "24w34a",
+    "24w40a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/fzzy-config"
+  },
+  {
+   "id": "fQEb0iXm",
+   "slug": "krypton",
+   "title": "Krypton",
+   "description": "A mod to optimize the Minecraft networking stack",
+   "author": "astei",
+   "icon": "https://cdn.modrinth.com/data/fQEb0iXm/3ea60899d060a9286e03b87bfa9e71d0cbe2dde7_96.webp",
+   "downloads": 48217816,
+   "categories": [
+    "fabric",
+    "optimization",
+    "utility"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "gameVersions": [
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4"
+   ],
+   "modrinth": "https://modrinth.com/mod/krypton"
+  },
+  {
+   "id": "Orvt0mRa",
+   "slug": "indium",
+   "title": "Indium",
+   "description": "Sodium addon providing support for the Fabric Rendering API, based on Indigo",
+   "author": "comp500",
+   "icon": "https://cdn.modrinth.com/data/Orvt0mRa/13f4ab01fac350702ba20871c9f964064073a5e2_96.webp",
+   "downloads": 46953221,
+   "categories": [
+    "fabric",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.19.2",
+    "1.19.3",
+    "1.19.4",
+    "1.20",
+    "1.20.1",
+    "1.20.2",
+    "1.20.3",
+    "1.20.4",
+    "1.20.5",
+    "1.20.6",
+    "1.21",
+    "1.21.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/indium"
+  },
+  {
+   "id": "uLbm7CG6",
+   "slug": "language-reload",
+   "title": "Language Reload",
+   "description": "Reduces load times and adds fallbacks for languages",
+   "author": "Jerozgen",
+   "icon": "https://cdn.modrinth.com/data/uLbm7CG6/9cae8ec18cac3b1cc6ef1efa239f381d669264e6.png",
+   "downloads": 46911963,
+   "categories": [
+    "fabric",
+    "optimization",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.8",
+    "1.21.9",
+    "22w16a",
+    "22w16b",
+    "22w17a",
+    "22w18a",
+    "22w19a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3"
+   ],
+   "modrinth": "https://modrinth.com/mod/language-reload"
+  },
+  {
+   "id": "kkmrDlKT",
+   "slug": "terrablender",
+   "title": "TerraBlender",
+   "description": "A library mod for adding biomes in a simple and compatible manner!",
+   "author": "Adubbz",
+   "icon": "https://cdn.modrinth.com/data/kkmrDlKT/ffe690c604b123c63ee77a5baf76cf008cb73663.png",
+   "downloads": 46237182,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "quilt",
+    "worldgen"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/terrablender"
+  },
+  {
+   "id": "Wnxd13zP",
+   "slug": "clumps",
+   "title": "Clumps",
+   "description": "Clumps XP orbs together to reduce lag",
+   "author": "jaredlll08",
+   "icon": "https://cdn.modrinth.com/data/Wnxd13zP/6a965bb7974c3e759a53a1c89c35de4acd4cf86a_96.webp",
+   "downloads": 46105199,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "storage",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "21w37a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/clumps"
+  },
+  {
+   "id": "twkfQtEc",
+   "slug": "moonlight",
+   "title": "Moonlight Lib",
+   "description": "dynamic data pack and registration, villager activities, custom map marker and a lot more",
+   "author": "MehVahdJukaar",
+   "icon": "https://cdn.modrinth.com/data/twkfQtEc/icon.png",
+   "downloads": 45937078,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.18.2",
+    "1.19",
+    "1.19.1",
+    "1.19.2",
+    "1.19.3",
+    "1.19.4",
+    "1.20",
+    "1.20.1",
+    "1.20.4",
+    "1.21",
+    "1.21.1",
+    "26.1.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/moonlight"
+  },
+  {
+   "id": "fuuu3xnx",
+   "slug": "searchables",
+   "title": "Searchables",
+   "description": "Searchables is a library mod that adds helper methods that allow for searching and filtering elements based on components, as well as offering built in auto-complete functionality.",
+   "author": "jaredlll08",
+   "icon": "https://cdn.modrinth.com/data/fuuu3xnx/206971d54b37b30a2e728b1c194f7f096963d05a_96.webp",
+   "downloads": 45826578,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/searchables"
+  },
+  {
+   "id": "xv94TkTM",
+   "slug": "controlling",
+   "title": "Controlling",
+   "description": "Adds a search bar to the Key-Bindings menu",
+   "author": "jaredlll08",
+   "icon": "https://cdn.modrinth.com/data/xv94TkTM/bdb6feb3d04ca37da4ed5aa73fef062a39d8b3e5_96.webp",
+   "downloads": 45719676,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.8.9",
+    "18w50a",
+    "19w41a",
+    "20w28a",
+    "20w30a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/controlling"
+  },
+  {
+   "id": "VSNURh3q",
+   "slug": "c2me-fabric",
+   "title": "Concurrent Chunk Management Engine (Fabric)",
+   "description": "A Fabric mod designed to improve the chunk performance of Minecraft.",
+   "author": "ishland",
+   "icon": "https://cdn.modrinth.com/data/VSNURh3q/3c2ce471054466712a44c8758a03e03bb868f93b_96.webp",
+   "downloads": 45474347,
+   "categories": [
+    "fabric",
+    "optimization"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "gameVersions": [
+    "26.4-snapshot-4",
+    "26.4-snapshot-5",
+    "26.4-snapshot-6",
+    "26.4-snapshot-7",
+    "26.4-snapshot-8",
+    "26.4-snapshot-9",
+    "26.4.1",
+    "26.4.1-rc-1",
+    "26.4.1-rc-2",
+    "26.4.1-rc-3",
+    "26.4.1-rc-4",
+    "26w14a"
+   ],
+   "modrinth": "https://modrinth.com/mod/c2me-fabric"
+  },
+  {
+   "id": "2M01OLQq",
+   "slug": "shulkerboxtooltip",
+   "title": "Shulker Box Tooltip",
+   "description": "View the contents of shulker boxes from your inventory",
+   "author": "MisterPeModder",
+   "icon": "https://cdn.modrinth.com/data/2M01OLQq/bb490716cf2590cf84100a495931c3d4743bce43_96.webp",
+   "downloads": 44322393,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "storage",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/shulkerboxtooltip"
+  },
+  {
+   "id": "O7RBXm3n",
+   "slug": "inventory-profiles-next",
+   "title": "Inventory Profiles Next",
+   "description": "Take control over your inventory. Sort. Move matching Items. Throw all. Locked slots. Gear sets! And much more.",
+   "author": "blackd",
+   "icon": "https://cdn.modrinth.com/data/O7RBXm3n/04cdecd37b4c7409f70d36fcdc85722ebf14aab8_96.webp",
+   "downloads": 44133090,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "storage",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "24w45a",
+    "24w46a",
+    "25w04a",
+    "25w05a",
+    "25w06a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/inventory-profiles-next"
+  },
+  {
+   "id": "fM515JnW",
+   "slug": "ambientsounds",
+   "title": "AmbientSounds",
+   "description": "#listentonature",
+   "author": "creativemd",
+   "icon": "https://cdn.modrinth.com/data/fM515JnW/9a8eca9c055ec1dd753a7209210fcb22a2d40ff7_96.webp",
+   "downloads": 43286328,
+   "categories": [
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/ambientsounds"
+  },
+  {
+   "id": "rcTfTZr3",
+   "slug": "presence-footsteps",
+   "title": "Presence Footsteps",
+   "description": "..An Overly complicated Sound Mod...",
+   "author": "Sollace",
+   "icon": "https://cdn.modrinth.com/data/rcTfTZr3/c08dc581f0bf3b729f86e962fa800463af86e9a2_96.webp",
+   "downloads": 43161457,
+   "categories": [
+    "decoration",
+    "fabric",
+    "liteloader",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "gameVersions": [
+    "26.2-snapshot-3",
+    "26.3",
+    "26.3-rc-3",
+    "26.4",
+    "26.4-rc-1",
+    "26.4-rc-2",
+    "26.4.1",
+    "26.4.1-rc-1",
+    "26.4.1-rc-2",
+    "26.4.1-rc-3",
+    "26.4.1-rc-4",
+    "26w14a"
+   ],
+   "modrinth": "https://modrinth.com/mod/presence-footsteps"
+  },
+  {
+   "id": "QwxR6Gcd",
+   "slug": "debugify",
+   "title": "Debugify",
+   "description": "Fixes Minecraft bugs found on the bug tracker",
+   "author": "isxander",
+   "icon": "https://cdn.modrinth.com/data/QwxR6Gcd/d16ec025a7f2d9908248bb4d1477e3e624a2f17f_96.webp",
+   "downloads": 42382922,
+   "categories": [
+    "fabric",
+    "forge",
+    "optimization",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.11",
+    "1.21.3",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/debugify"
+  },
+  {
+   "id": "UVtY3ZAC",
+   "slug": "enchantment-descriptions",
+   "title": "Enchantment Descriptions",
+   "description": "Provides a way to get enchantment descriptions from enchanted books.",
+   "author": "Darkhax",
+   "icon": "https://cdn.modrinth.com/data/UVtY3ZAC/1f857baf3d1f78e40343925176c084838c91a891_96.webp",
+   "downloads": 42135781,
+   "categories": [
+    "fabric",
+    "forge",
+    "magic",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.9.4",
+    "21w13a",
+    "21w14a",
+    "21w15a",
+    "22w14a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/enchantment-descriptions"
+  },
+  {
+   "id": "GcWjdA9I",
+   "slug": "malilib",
+   "title": "MaLiLib",
+   "description": "A library mod for client-side mods. Contains most of the common/shared code of masa's client mods, and adds some inter-operation support between the dependent mods.",
+   "author": "masa",
+   "icon": "https://cdn.modrinth.com/data/GcWjdA9I/a530ae55df5e0c405f5cf1b3e4fd6163a398bdc3.png",
+   "downloads": 41983904,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "liteloader",
+    "ornithe",
+    "rift",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge"
+   ],
+   "gameVersions": [
+    "21w08b",
+    "21w13a",
+    "21w14a",
+    "21w18a",
+    "23w43b",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/malilib"
+  },
+  {
+   "id": "uCdwusMi",
+   "slug": "distanthorizons",
+   "title": "Distant Horizons",
+   "description": "Massively increase render distance without harming performance.",
+   "author": "jeseibel",
+   "icon": "https://cdn.modrinth.com/data/uCdwusMi/e716cda9bb568b5373ff76e363fb4c6d7278fba6_96.webp",
+   "downloads": 40606297,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "optimization",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "1.7.10",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/distanthorizons"
+  },
+  {
+   "id": "HXF82T3G",
+   "slug": "biomes-o-plenty",
+   "title": "Biomes O' Plenty",
+   "description": "Adds 50+ unique biomes to enhance your world, with new trees, flowers, and more!",
+   "author": "Forstride",
+   "icon": "https://cdn.modrinth.com/data/HXF82T3G/ffb870e12c325b795d54833f8f899126553ef06f.png",
+   "downloads": 40397414,
+   "categories": [
+    "adventure",
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge",
+    "worldgen"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.9",
+    "1.7.10",
+    "1.8",
+    "1.8.8",
+    "1.8.9",
+    "1.9",
+    "1.9.4",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/biomes-o-plenty"
+  },
+  {
+   "id": "GchcoXML",
+   "slug": "oculus",
+   "title": "Oculus",
+   "description": "Unofficial Fork of \"Iris\", made to work with FML",
+   "author": "Asek3",
+   "icon": "https://cdn.modrinth.com/data/GchcoXML/09ef853cdfd3d467dead4faef37102535a2185d5_96.webp",
+   "downloads": 40213187,
+   "categories": [
+    "decoration",
+    "forge",
+    "neoforge",
+    "optimization"
+   ],
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.16.5",
+    "1.18.2",
+    "1.19",
+    "1.19.1",
+    "1.19.2",
+    "1.19.4",
+    "1.20",
+    "1.20.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/oculus"
+  },
+  {
+   "id": "5faXoLqX",
+   "slug": "iceberg",
+   "title": "Iceberg",
+   "description": "A modding library that contains new events, helpers, and utilities to make modder's lives easier.",
+   "author": "Grend",
+   "icon": "https://cdn.modrinth.com/data/5faXoLqX/88c9b9918841470dad995049244ef7a3cb2f34f5_96.webp",
+   "downloads": 40034524,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.20.5",
+    "1.20.6",
+    "1.21",
+    "1.21.1",
+    "1.21.11",
+    "1.21.3",
+    "1.21.4",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3"
+   ],
+   "modrinth": "https://modrinth.com/mod/iceberg"
+  },
+  {
+   "id": "NRjRiSSD",
+   "slug": "memoryleakfix",
+   "title": "Memory Leak Fix",
+   "description": "A mod that fixes random memory leaks for both the client and server",
+   "author": "FX",
+   "icon": "https://cdn.modrinth.com/data/NRjRiSSD/a279c19f9c3574339fa90f675aa8a94f8f6cff92_96.webp",
+   "downloads": 39948017,
+   "categories": [
+    "fabric",
+    "forge",
+    "optimization",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "21w37a",
+    "21w38a",
+    "21w39a",
+    "21w40a",
+    "21w41a",
+    "21w42a",
+    "21w43a",
+    "21w44a",
+    "22w03a",
+    "22w05a",
+    "22w06a",
+    "22w07a"
+   ],
+   "modrinth": "https://modrinth.com/mod/memoryleakfix"
+  },
+  {
+   "id": "sk9rgfiA",
+   "slug": "embeddium",
+   "title": "Embeddium",
+   "description": "A powerful, mod-friendly, FOSS client performance mod for NeoForge",
+   "author": "FiniteReality",
+   "icon": "https://cdn.modrinth.com/data/sk9rgfiA/55f9c50284f8abbbe2a485abfd6a16209201e451_96.webp",
+   "downloads": 39753984,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "optimization"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.20.6",
+    "1.21",
+    "1.21.1",
+    "1.21.4",
+    "24w07a",
+    "24w09a",
+    "24w10a",
+    "24w11a",
+    "24w12a",
+    "24w13a",
+    "24w14a",
+    "24w14potato"
+   ],
+   "modrinth": "https://modrinth.com/mod/embeddium"
+  },
+  {
+   "id": "G1hIVOrD",
+   "slug": "resourceful-lib",
+   "title": "Resourceful Lib",
+   "description": "Resourceful Lib is a modding library that contains valuable utilities and APIs developed by Team Resourceful.",
+   "author": "ThatGravyBoat",
+   "icon": "https://cdn.modrinth.com/data/G1hIVOrD/52130f41d05162ce6d7d1832a47d3c238d102632_96.webp",
+   "downloads": 39482008,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/resourceful-lib"
+  },
+  {
+   "id": "nU0bVIaL",
+   "slug": "patchouli",
+   "title": "Patchouli",
+   "description": "Accessible, Data-Driven, Dependency-Free Documentation for Minecraft Modders and Pack Makers",
+   "author": "Vazkii",
+   "icon": "https://cdn.modrinth.com/data/nU0bVIaL/c271809dda89c9e7a39f19d91f7cf6fba3ede585_96.webp",
+   "downloads": 38910539,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.19",
+    "1.19.2",
+    "1.19.3",
+    "1.19.4",
+    "1.20.1",
+    "1.20.4",
+    "1.20.6",
+    "1.21",
+    "1.21.1",
+    "26.1",
+    "26.1.1",
+    "26.1.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/patchouli"
+  },
+  {
+   "id": "Ua7DFN59",
+   "slug": "yungs-api",
+   "title": "YUNG's API",
+   "description": "Library mod for YUNG's mods.",
+   "author": "YUNGNICKYOUNG",
+   "icon": "https://cdn.modrinth.com/data/Ua7DFN59/0fab1c351bf00926a8e1c91dc64b7c88832c3e1f_96.webp",
+   "downloads": 38647687,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "worldgen"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.18.2",
+    "1.19.2",
+    "1.19.3",
+    "1.19.4",
+    "1.20",
+    "1.20.1",
+    "1.20.4",
+    "1.21",
+    "1.21.1",
+    "1.21.4",
+    "26.1.1",
+    "26.1.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/yungs-api"
+  },
+  {
+   "id": "onSQdWhM",
+   "slug": "libipn",
+   "title": "libIPN",
+   "description": "Inventory Profiles Next GUI/Config library",
+   "author": "blackd",
+   "icon": "https://cdn.modrinth.com/data/onSQdWhM/feb2d62d9f150539bfd2a69d373866b1e643545c_96.webp",
+   "downloads": 38623588,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "24w45a",
+    "24w46a",
+    "25w04a",
+    "25w05a",
+    "25w06a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/libipn"
+  },
+  {
+   "id": "MdwFAVRL",
+   "slug": "cobblemon",
+   "title": "Cobblemon",
+   "description": "A Pokémon mod for Fabric and NeoForge",
+   "author": "CobbledStudios",
+   "icon": "https://cdn.modrinth.com/data/MdwFAVRL/abfca1654a2d09bab85cbffcc9869938c951ee0e_96.webp",
+   "downloads": 38217778,
+   "categories": [
+    "adventure",
+    "fabric",
+    "forge",
+    "mobs",
+    "neoforge",
+    "worldgen"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.19.2",
+    "1.20.1",
+    "1.21.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/cobblemon"
+  },
+  {
+   "id": "8shC1gFX",
+   "slug": "betterf3",
+   "title": "BetterF3",
+   "description": "BetterF3 is a mod that replaces Minecraft's original debug HUD with a highly customizable, more human-readable HUD.",
+   "author": "TreyRuffy",
+   "icon": "https://cdn.modrinth.com/data/8shC1gFX/icon.png",
+   "downloads": 38126313,
+   "categories": [
+    "decoration",
+    "fabric",
+    "forge",
+    "game-mechanics",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "22w42a",
+    "24w12a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3"
+   ],
+   "modrinth": "https://modrinth.com/mod/betterf3"
+  },
+  {
+   "id": "LN9BxssP",
+   "slug": "papyrus-config-lib",
+   "title": "Papyrus Config Library",
+   "description": "Config library with a fancy config screen and live previews! Formerly SuperMartijn642's Config Library.",
+   "author": "SuperMartijn642",
+   "icon": "https://cdn.modrinth.com/data/LN9BxssP/6386281c292c1365e72b340427d4d4684a73a98e.png",
+   "downloads": 35988665,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/papyrus-config-lib"
+  },
+  {
+   "id": "vvuO3ImH",
+   "slug": "curios",
+   "title": "Curios API",
+   "description": "A flexible and expandable accessory/equipment API for users and developers.",
+   "author": "TheIllusiveC4",
+   "icon": "https://cdn.modrinth.com/data/vvuO3ImH/2a7323ca80849de0bcb50299e18acdf8bf394682.png",
+   "downloads": 35864772,
+   "categories": [
+    "equipment",
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4"
+   ],
+   "modrinth": "https://modrinth.com/mod/curios"
+  },
+  {
+   "id": "3azQ6p0W",
+   "slug": "cherished-worlds",
+   "title": "Cherished Worlds",
+   "description": "Favorite/pin/bookmark certain worlds, which will always be at the top of the list and cannot be deleted.",
+   "author": "TheIllusiveC4",
+   "icon": "https://cdn.modrinth.com/data/3azQ6p0W/14d3a7430f4e834fc0a86d228c6e17e5b9b33a0a.png",
+   "downloads": 35685719,
+   "categories": [
+    "fabric",
+    "forge",
+    "management",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.11",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3"
+   ],
+   "modrinth": "https://modrinth.com/mod/cherished-worlds"
+  },
+  {
+   "id": "QdG47OkI",
+   "slug": "modelfix",
+   "title": "Model Gap Fix",
+   "description": "Fixes gaps in Block Models and Item Models",
+   "author": "MehVahdJukaar",
+   "icon": "https://cdn.modrinth.com/data/QdG47OkI/5a8203e120985d11616614e11ad7b888997000d8.png",
+   "downloads": 34936767,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "optimization",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.20.1",
+    "1.20.3",
+    "1.20.4",
+    "1.21",
+    "1.21.1",
+    "1.21.10",
+    "1.21.3",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8"
+   ],
+   "modrinth": "https://modrinth.com/mod/modelfix"
+  },
+  {
+   "id": "SzzJttH8",
+   "slug": "timeless-and-classics-zero",
+   "title": "[TaCZ] Timeless and Classics Zero",
+   "description": "The most Immersive and Customizable modern FPS experience in Minecraft - A complete Remaster of the TaC gun mod by the original team.",
+   "author": "craneblock6666",
+   "icon": "https://cdn.modrinth.com/data/SzzJttH8/fd27766d2bb8390d284696b1dbd358f87e081439_96.webp",
+   "downloads": 34177848,
+   "categories": [
+    "adventure",
+    "equipment",
+    "forge",
+    "neoforge"
+   ],
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.18.2",
+    "1.19",
+    "1.19.1",
+    "1.19.2",
+    "1.20",
+    "1.20.1",
+    "1.21.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/timeless-and-classics-zero"
+  },
+  {
+   "id": "rLLJ1OZM",
+   "slug": "coroutil",
+   "title": "CoroUtil",
+   "description": "Shared library mod for Corosus's mods",
+   "author": "Corosus",
+   "icon": "https://cdn.modrinth.com/data/rLLJ1OZM/7c7b819ec62d311533db06f6674ce4ebeb867a9d_96.webp",
+   "downloads": 33916960,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.16.5",
+    "1.18.2",
+    "1.19.2",
+    "1.19.4",
+    "1.20.1",
+    "1.20.4",
+    "1.20.6",
+    "1.21",
+    "1.21.1",
+    "1.21.3",
+    "1.21.4",
+    "26.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/coroutil"
+  },
+  {
+   "id": "codAaoxh",
+   "slug": "midnightlib",
+   "title": "MidnightLib",
+   "description": "Common library providing a lightweight configuration system",
+   "author": "Motschen",
+   "icon": "https://cdn.modrinth.com/data/codAaoxh/76ce92742fea39dadbf9a68a389b4690f10ebd52_96.webp",
+   "downloads": 33669690,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "21w43a",
+    "22w42a",
+    "22w43a",
+    "23w06a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.2-pre-3",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/midnightlib"
+  },
+  {
+   "id": "c7m1mi73",
+   "slug": "packet-fixer",
+   "title": "Packet Fixer",
+   "description": "A simple mod to fix various problems with packets, nbt and timeouts.",
+   "author": "TonimatasDEV",
+   "icon": "https://cdn.modrinth.com/data/c7m1mi73/388af00d61fa57e7e10612bcc099bf6ee0794e5e.png",
+   "downloads": 33416984,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "optimization",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/packet-fixer"
+  },
+  {
+   "id": "Aqlf1Shp",
+   "slug": "forgified-fabric-api",
+   "title": "Forgified Fabric API",
+   "description": "Fabric API implemented on top of NeoForge",
+   "author": "Su5eD",
+   "icon": "https://cdn.modrinth.com/data/Aqlf1Shp/bcdcfed483b0365807f75181eea89b7960cd3b1b_96.webp",
+   "downloads": 32514588,
+   "categories": [
+    "forge",
+    "library",
+    "neoforge"
+   ],
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.20.1",
+    "1.21",
+    "1.21.1",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/forgified-fabric-api"
+  },
+  {
+   "id": "fRiHVvU7",
+   "slug": "emi",
+   "title": "EMI",
+   "description": "A featureful and accessible item and recipe viewer",
+   "author": "Emi",
+   "icon": "https://cdn.modrinth.com/data/fRiHVvU7/395fe5302b2bab612ef0623509f768f3c5a5ee0f.webp",
+   "downloads": 32501536,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.19",
+    "1.19.1",
+    "1.19.2",
+    "1.19.3",
+    "1.19.4",
+    "1.20",
+    "1.20.1",
+    "1.20.2",
+    "1.20.4",
+    "1.20.6",
+    "1.21",
+    "1.21.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/emi"
+  },
+  {
+   "id": "ETlrkaYF",
+   "slug": "cubes-without-borders",
+   "title": "Cubes Without Borders",
+   "description": "Allows you to play Minecraft in a borderless fullscreen window.",
+   "author": "Kira-NT",
+   "icon": "https://cdn.modrinth.com/data/ETlrkaYF/6c1711b4b788b5f25cc1e99ed8805aea94d9e167_96.webp",
+   "downloads": 32466357,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/cubes-without-borders"
+  },
+  {
+   "id": "rI0hvYcd",
+   "slug": "visuality",
+   "title": "Visuality",
+   "description": "Little visual improvements by adding a bunch of new particles.",
+   "author": "PinkGoosik",
+   "icon": "https://cdn.modrinth.com/data/rI0hvYcd/5c866549318e907bbfe0d525afe43cb17a36a481.png",
+   "downloads": 32394809,
+   "categories": [
+    "decoration",
+    "fabric",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/visuality"
+  },
+  {
+   "id": "8qkXwOnk",
+   "slug": "morechathistory",
+   "title": "More Chat History",
+   "description": "Increases the maximum length of chat history.",
+   "author": "JackFred",
+   "icon": "https://cdn.modrinth.com/data/8qkXwOnk/icon.png",
+   "downloads": 32059261,
+   "categories": [
+    "fabric",
+    "quilt",
+    "social",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "gameVersions": [
+    "23w43a",
+    "23w43b",
+    "23w44a",
+    "23w45a",
+    "23w46a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/morechathistory"
+  },
+  {
+   "id": "4H6sumDB",
+   "slug": "euphoria-patches",
+   "title": "Euphoria Patches",
+   "description": "Euphoria Patches is an add-on for Complementary Shaders, extending it with more optional features and settings.",
+   "author": "SpacEagle17",
+   "icon": "https://cdn.modrinth.com/data/4H6sumDB/437130f3f10997f720ff0b788cb24cde3b3b8541.png",
+   "downloads": 31706608,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "26.4-snapshot-5",
+    "26.4-snapshot-6",
+    "26.4-snapshot-7",
+    "26.4-snapshot-8",
+    "26.4-snapshot-9",
+    "26.4.1",
+    "26.4.1-rc-1",
+    "26.4.1-rc-2",
+    "26.4.1-rc-3",
+    "26.4.1-rc-4",
+    "26w14a",
+    "3D-Shareware-v1.34"
+   ],
+   "modrinth": "https://modrinth.com/mod/euphoria-patches"
+  },
+  {
+   "id": "fFEIiSDQ",
+   "slug": "supplementaries",
+   "title": "Supplementaries",
+   "description": "Vanilla+ additions: Jars, signposts, faucets, weather vanes spring launchers, sconces, planters, lights, decoration and automation",
+   "author": "MehVahdJukaar",
+   "icon": "https://cdn.modrinth.com/data/fFEIiSDQ/e9f5f66fa3b67e54acb91258a1428d68311c58bc_96.webp",
+   "downloads": 30712382,
+   "categories": [
+    "decoration",
+    "fabric",
+    "forge",
+    "game-mechanics",
+    "neoforge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.18",
+    "1.18.1",
+    "1.18.2",
+    "1.19",
+    "1.19.1",
+    "1.19.2",
+    "1.19.4",
+    "1.20",
+    "1.20.1",
+    "1.21",
+    "1.21.1",
+    "26.1.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/supplementaries"
+  },
+  {
+   "id": "ZP7xHXtw",
+   "slug": "rrls",
+   "title": "Remove Reloading Screen",
+   "description": "Makes resource packs load in the background, allowing you to do other things while waiting!",
+   "author": "dima_dencep",
+   "icon": "https://cdn.modrinth.com/data/ZP7xHXtw/7a416b09817a79adfa6a3ef9368990135e276821_96.webp",
+   "downloads": 30451871,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "optimization",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "24w14a",
+    "26.1",
+    "26.1-pre-1",
+    "26.1-snapshot-11",
+    "26.1-snapshot-6",
+    "26.1-snapshot-9",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/rrls"
+  },
+  {
+   "id": "bEpr0Arc",
+   "slug": "litematica",
+   "title": "Litematica",
+   "description": "A client-side schematic mod with extra features for creative mode work",
+   "author": "masa",
+   "icon": "https://cdn.modrinth.com/data/bEpr0Arc/25b5529d7a3b030ac136a6ce879d8ed2a1aa4a8d.png",
+   "downloads": 30242593,
+   "categories": [
+    "fabric",
+    "forge",
+    "liteloader",
+    "ornithe",
+    "rift",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge"
+   ],
+   "gameVersions": [
+    "21w05a",
+    "21w08b",
+    "21w14a",
+    "21w18a",
+    "23w43b",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/litematica"
+  },
+  {
+   "id": "gedNE4y2",
+   "slug": "playeranimator",
+   "title": "playerAnimator",
+   "description": "animate the player",
+   "author": "KosmX",
+   "icon": "",
+   "downloads": 30063338,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.19.4-rc2",
+    "1.20",
+    "1.20.1",
+    "1.20.4",
+    "1.21",
+    "1.21.1",
+    "1.21.3",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "23w13a_or_b"
+   ],
+   "modrinth": "https://modrinth.com/mod/playeranimator"
+  },
+  {
+   "id": "LOpKHB2A",
+   "slug": "waystones",
+   "title": "Waystones",
+   "description": "Teleport from waystone to waystone or craft magical scrolls to warp.",
+   "author": "BlayTheNinth",
+   "icon": "https://cdn.modrinth.com/data/LOpKHB2A/d56c030a875582aff5bab477ddcfec317a1610f0_96.webp",
+   "downloads": 30042930,
+   "categories": [
+    "adventure",
+    "fabric",
+    "forge",
+    "magic",
+    "neoforge",
+    "transportation"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.3",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/waystones"
+  },
+  {
+   "id": "joEfVgkn",
+   "slug": "carry-on",
+   "title": "Carry On",
+   "description": "Carry On allows you to pick up Tile Entities and Mobs and carry them around!",
+   "author": "Tschipp",
+   "icon": "https://cdn.modrinth.com/data/joEfVgkn/d7750a532cd45c9020bf4d07f304191de6e98c19_96.webp",
+   "downloads": 29769403,
+   "categories": [
+    "fabric",
+    "forge",
+    "game-mechanics",
+    "neoforge",
+    "storage",
+    "transportation"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/carry-on"
+  },
+  {
+   "id": "LNytGWDc",
+   "slug": "create",
+   "title": "Create",
+   "description": "Aesthetic Technology that empowers the Player",
+   "author": "simibubi",
+   "icon": "https://cdn.modrinth.com/data/LNytGWDc/61d716699bcf1ec42ed4926a9e1c7311be6087e2_96.webp",
+   "downloads": 29523110,
+   "categories": [
+    "decoration",
+    "forge",
+    "neoforge",
+    "technology",
+    "utility"
+   ],
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.18.2",
+    "1.19.2",
+    "1.20.1",
+    "1.21.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/create"
+  },
+  {
+   "id": "JuksLGBQ",
+   "slug": "optigui",
+   "title": "OptiGUI",
+   "description": "Blazing fast custom GUI textures on Fabric and Quilt with built-in OptiFine custom GUI resource pack support",
+   "author": "opekope2",
+   "icon": "https://cdn.modrinth.com/data/JuksLGBQ/5e7e96524f7a7bcd8fb8936da34f8a26fb5c6a41_96.webp",
+   "downloads": 29478198,
+   "categories": [
+    "decoration",
+    "fabric",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/optigui"
+  },
+  {
+   "id": "WhbRG4iK",
+   "slug": "fallingleaves",
+   "title": "Falling Leaves",
+   "description": "Adds a neat little particle effect to leaf blocks",
+   "author": "Fourmisain",
+   "icon": "https://cdn.modrinth.com/data/WhbRG4iK/58f5b66cb54787d9c25228d667f61144371c3867_96.webp",
+   "downloads": 29338189,
+   "categories": [
+    "decoration",
+    "fabric"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "gameVersions": [
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "21w41a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/fallingleaves"
+  },
+  {
+   "id": "M1953qlQ",
+   "slug": "resourceful-config",
+   "title": "Resourceful Config",
+   "description": "Resourceful Config is a mod that allows for developers to make cross-platform configs",
+   "author": "ThatGravyBoat",
+   "icon": "https://cdn.modrinth.com/data/M1953qlQ/cadcab644905f7e9ee92220d29f5c27113eb167b_96.webp",
+   "downloads": 29226878,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/resourceful-config"
+  },
+  {
+   "id": "Q2OqKxDG",
+   "slug": "better-advancements",
+   "title": "Better Advancements",
+   "description": "Better Advancements tries to improve the UI and UX for the advancements system in minecraft 1.12+ in a modded environment",
+   "author": "way2muchnoise",
+   "icon": "https://cdn.modrinth.com/data/Q2OqKxDG/b1519a191e62135647f66394d526d179ab5b598d.png",
+   "downloads": 29187545,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.3",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/better-advancements"
+  },
+  {
+   "id": "fPetb5Kh",
+   "slug": "natures-compass",
+   "title": "Nature's Compass",
+   "description": "Allows you to locate biomes anywhere in the world.",
+   "author": "Chaosyr",
+   "icon": "https://cdn.modrinth.com/data/fPetb5Kh/95e4110a4cf600843c4ba9d545cc1b60e2c00eaa.png",
+   "downloads": 29073985,
+   "categories": [
+    "adventure",
+    "equipment",
+    "fabric",
+    "forge",
+    "neoforge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.3",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.7.10",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3"
+   ],
+   "modrinth": "https://modrinth.com/mod/natures-compass"
+  },
+  {
+   "id": "pJmCFF0p",
+   "slug": "handcrafted",
+   "title": "Handcrafted",
+   "description": "Make your house a home!",
+   "author": "CodexAdrian",
+   "icon": "https://cdn.modrinth.com/data/pJmCFF0p/e89faefc522d601db2a5fd70136f37ef7ce18569.png",
+   "downloads": 28888456,
+   "categories": [
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.19.2",
+    "1.19.3",
+    "1.19.4",
+    "1.20",
+    "1.20.1",
+    "1.20.2",
+    "1.20.4",
+    "1.21",
+    "1.21.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/handcrafted"
+  },
+  {
+   "id": "3IuO68q1",
+   "slug": "puzzle",
+   "title": "Puzzle",
+   "description": "Adds resourcepack features and a GUI to configure OptiFine alternatives more conveniently.",
+   "author": "Motschen",
+   "icon": "https://cdn.modrinth.com/data/3IuO68q1/7f24e545ac7779557dfffb89b6e0981d0c2d4a7e_96.webp",
+   "downloads": 28802142,
+   "categories": [
+    "fabric",
+    "library",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/puzzle"
+  },
+  {
+   "id": "u58R1TMW",
+   "slug": "connector",
+   "title": "Sinytra Connector",
+   "description": "Lets you play Fabric mods on NeoForge",
+   "author": "Su5eD",
+   "icon": "https://cdn.modrinth.com/data/u58R1TMW/cc0775e1d038b26b7c91144fe4c5ee3b21d3a6a3_96.webp",
+   "downloads": 28616121,
+   "categories": [
+    "cursed",
+    "forge",
+    "library",
+    "neoforge",
+    "utility"
+   ],
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.20.1",
+    "1.21",
+    "1.21.1",
+    "26.1.2",
+    "26.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/connector"
+  },
+  {
+   "id": "qANg5Jrr",
+   "slug": "e4mc",
+   "title": "e4mc",
+   "description": "Open a LAN server to anyone, anywhere, anytime.",
+   "author": "vgskye",
+   "icon": "https://cdn.modrinth.com/data/qANg5Jrr/b2a7b56dadf51d104bfb315e5e8241515e346fae_96.webp",
+   "downloads": 28440086,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "social",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1-snapshot-9",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3"
+   ],
+   "modrinth": "https://modrinth.com/mod/e4mc"
+  },
+  {
+   "id": "kfqD1JRw",
+   "slug": "visual-workbench",
+   "title": "Visual Workbench",
+   "description": "Items stay inside of crafting tables and are also rendered on top. It's really fancy!",
+   "author": "Fuzs",
+   "icon": "https://cdn.modrinth.com/data/kfqD1JRw/e56a31e890d21c82cc454593e023df09f5ae3c36_96.webp",
+   "downloads": 28420237,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/visual-workbench"
+  },
+  {
+   "id": "nfn13YXA",
+   "slug": "rei",
+   "title": "Roughly Enough Items (REI)",
+   "description": "Clean and Customizable. Alternative to Just Enough Items/JEI.",
+   "author": "shedaniel",
+   "icon": "https://cdn.modrinth.com/data/nfn13YXA/54ac5daa4166011bae713448e84413987316433a_96.webp",
+   "downloads": 28409412,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "rift"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.8",
+    "1.21.9",
+    "23w13a_or_b",
+    "24w09a",
+    "24w14potato",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/rei"
+  },
+  {
+   "id": "9mtu0sUO",
+   "slug": "fast-ip-ping",
+   "title": "Fast IP Ping",
+   "description": "Yeet the laggy reversed DNS lookup for literal IP server addresses",
+   "author": "fallen-breath",
+   "icon": "https://cdn.modrinth.com/data/9mtu0sUO/dca186a8a57d45ad06e88de6cfc45d4cc4c6a0ba.png",
+   "downloads": 28154659,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "optimization"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/fast-ip-ping"
+  },
+  {
+   "id": "tagwiZkJ",
+   "slug": "polymorph",
+   "title": "Polymorph",
+   "description": "No more recipe conflicts! Adds an option to choose the crafting result if more than one is available.",
+   "author": "TheIllusiveC4",
+   "icon": "https://cdn.modrinth.com/data/tagwiZkJ/ed244c5829bde539763c7fffb55cb3194a349d66.png",
+   "downloads": 27955898,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.19",
+    "1.19.1",
+    "1.19.2",
+    "1.19.3",
+    "1.19.4",
+    "1.20",
+    "1.20.1",
+    "1.20.2",
+    "1.20.4",
+    "1.20.6",
+    "1.21",
+    "1.21.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/polymorph"
+  },
+  {
+   "id": "XaDC71GB",
+   "slug": "lithostitched",
+   "title": "Lithostitched",
+   "description": "Library mod with new configurability and compatibility enhancements for worldgen",
+   "author": "Apollo",
+   "icon": "https://cdn.modrinth.com/data/XaDC71GB/bc3425bcb318176adc7da99b6eec48787eed98d3.png",
+   "downloads": 27853652,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "utility",
+    "worldgen"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.2-pre-2",
+    "26.2-rc-2",
+    "26.3",
+    "26.3-pre-2",
+    "26.3-snapshot-10",
+    "26.3-snapshot-7",
+    "26.4",
+    "26.4-rc-1",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/lithostitched"
+  },
+  {
+   "id": "EIa1eiMm",
+   "slug": "sodium-shadowy-path-blocks",
+   "title": "Sodium Shadowy Path Blocks (SSPB)",
+   "description": "Reintroduces vanilla-like smooth lighting to non-full blocks (e.g. dirt paths and how they have dark shading when directly next to a full block) when using Sodium. ",
+   "author": "Rynnavinx",
+   "icon": "https://cdn.modrinth.com/data/EIa1eiMm/7ea3bc26470ba1f45b1c980d5058b033a752396b_96.webp",
+   "downloads": 27704615,
+   "categories": [
+    "decoration",
+    "fabric",
+    "neoforge",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/sodium-shadowy-path-blocks"
+  },
+  {
+   "id": "qnQsVE2z",
+   "slug": "quark",
+   "title": "Quark",
+   "description": "A Quark is a very small thing. This mod is a collection of small things...",
+   "author": "Vazkii",
+   "icon": "https://cdn.modrinth.com/data/qnQsVE2z/aef2119751d026421b9e9dc83d4470eec9f91a16_96.webp",
+   "downloads": 27342062,
+   "categories": [
+    "forge",
+    "game-mechanics",
+    "neoforge",
+    "technology",
+    "utility"
+   ],
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.10.2",
+    "1.11.2",
+    "1.12.2",
+    "1.14.4",
+    "1.15.2",
+    "1.16.5",
+    "1.18.2",
+    "1.19.2",
+    "1.20.1",
+    "1.21",
+    "1.21.1",
+    "1.9.4"
+   ],
+   "modrinth": "https://modrinth.com/mod/quark"
+  },
+  {
+   "id": "R2OftAxM",
+   "slug": "farmers-delight",
+   "title": "Farmer's Delight",
+   "description": "A farming and cooking expansion for Minecraft!",
+   "author": "vectorwing",
+   "icon": "https://cdn.modrinth.com/data/R2OftAxM/8e7aa38ab94d94bb0a2894a218b69beb49002b34.png",
+   "downloads": 27310668,
+   "categories": [
+    "decoration",
+    "equipment",
+    "food",
+    "forge",
+    "neoforge"
+   ],
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.18.2",
+    "1.19",
+    "1.19.1",
+    "1.19.2",
+    "1.20",
+    "1.20.1",
+    "1.21",
+    "1.21.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/farmers-delight"
+  },
+  {
+   "id": "nPZr02ET",
+   "slug": "netherportalfix",
+   "title": "NetherPortalFix",
+   "description": "Ensures correct destinations when traveling back and forth through Nether Portals in Multiplayer.",
+   "author": "BlayTheNinth",
+   "icon": "https://cdn.modrinth.com/data/nPZr02ET/1496de70af297897258b7520aafc0886fa0ad918_96.webp",
+   "downloads": 27140236,
+   "categories": [
+    "fabric",
+    "forge",
+    "game-mechanics",
+    "neoforge",
+    "social",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/netherportalfix"
+  },
+  {
+   "id": "DOUdJVEm",
+   "slug": "controlify",
+   "title": "Controlify (Controller support)",
+   "description": "Adds the best controller support to Minecraft Java edition!",
+   "author": "isxander",
+   "icon": "https://cdn.modrinth.com/data/DOUdJVEm/5a6c126c4c761ba3e8e9d3ef09a68e16ff60ff22_96.webp",
+   "downloads": 27137748,
+   "categories": [
+    "fabric",
+    "neoforge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.8",
+    "1.21.9",
+    "23w05a",
+    "23w06a",
+    "24w14potato",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/controlify"
+  },
+  {
+   "id": "kqJFAPU9",
+   "slug": "better-mount-hud",
+   "title": "Better Mount HUD",
+   "description": "Improves the ingame HUD while riding a mount",
+   "author": "Lortseam",
+   "icon": "https://cdn.modrinth.com/data/kqJFAPU9/2347cd97d4d4a5f87842dccebd8eba211d77d37a_96.webp",
+   "downloads": 27064656,
+   "categories": [
+    "fabric",
+    "utility"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "gameVersions": [
+    "1.21.11",
+    "1.21.3",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3"
+   ],
+   "modrinth": "https://modrinth.com/mod/better-mount-hud"
+  },
+  {
+   "id": "s3dmwKy5",
+   "slug": "glitchcore",
+   "title": "GlitchCore",
+   "description": "A library mod aimed at abstracting mod loaders and providing various utilities for our mods.",
+   "author": "Adubbz",
+   "icon": "https://cdn.modrinth.com/data/s3dmwKy5/76dd9e7bc737a02b723730ab34f536ab43936980.png",
+   "downloads": 27018708,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/glitchcore"
+  },
+  {
+   "id": "vE2FN5qn",
+   "slug": "lmd",
+   "title": "Let Me Despawn",
+   "description": "Improves performance by tweaking mob despawn rules. Say bye to pesky unintentional persistent mobs.",
+   "author": "frikinjay",
+   "icon": "https://cdn.modrinth.com/data/vE2FN5qn/2609f745e46bd92e57a67e1da07319eb2154c6f7.png",
+   "downloads": 27007463,
+   "categories": [
+    "bukkit",
+    "fabric",
+    "folia",
+    "forge",
+    "neoforge",
+    "optimization",
+    "paper",
+    "purpur",
+    "quilt",
+    "spigot"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "26.4-snapshot-4",
+    "26.4-snapshot-5",
+    "26.4-snapshot-6",
+    "26.4-snapshot-7",
+    "26.4-snapshot-8",
+    "26.4-snapshot-9",
+    "26.4.1",
+    "26.4.1-rc-1",
+    "26.4.1-rc-2",
+    "26.4.1-rc-3",
+    "26.4.1-rc-4",
+    "26w14a"
+   ],
+   "modrinth": "https://modrinth.com/mod/lmd"
+  },
+  {
+   "id": "otVJckYQ",
+   "slug": "cit-resewn",
+   "title": "CIT Resewn",
+   "description": "Re-implements MCPatcher's CIT (custom item textures from optifine resource packs)",
+   "author": "shsupercm",
+   "icon": "https://cdn.modrinth.com/data/otVJckYQ/4d29d9564b0ec6e21841097527c0b489dcc6a318_96.webp",
+   "downloads": 26946439,
+   "categories": [
+    "fabric",
+    "utility"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "gameVersions": [
+    "1.18.2",
+    "1.19",
+    "1.19.1",
+    "1.19.2",
+    "1.19.3",
+    "1.19.4",
+    "1.20",
+    "1.20.1",
+    "1.20.2",
+    "1.20.4",
+    "1.21",
+    "1.21.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/cit-resewn"
+  },
+  {
+   "id": "OVuFYfre",
+   "slug": "ebe",
+   "title": "Enhanced Block Entities",
+   "description": "Reduce block entity FPS lag with almost no compromises, and improve their visuals",
+   "author": "FoundationGames",
+   "icon": "https://cdn.modrinth.com/data/OVuFYfre/7313d540ef9514d8680acd5b3feb6a5a079f20fe_96.webp",
+   "downloads": 26676536,
+   "categories": [
+    "fabric",
+    "optimization",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.20",
+    "1.20.1",
+    "1.20.2",
+    "1.20.3",
+    "1.20.4",
+    "1.20.5",
+    "1.20.6",
+    "1.21",
+    "1.21.1",
+    "1.21.2",
+    "1.21.3",
+    "1.21.4"
+   ],
+   "modrinth": "https://modrinth.com/mod/ebe"
+  },
+  {
+   "id": "x1hIzbuY",
+   "slug": "fastquit",
+   "title": "FastQuit",
+   "description": "Lets you return to the Title Screen early while your world is still saving in the background!",
+   "author": "contaria",
+   "icon": "https://cdn.modrinth.com/data/x1hIzbuY/930154d1ed3e855079c5f6ee63faeb9bcbe87cfd_96.webp",
+   "downloads": 26648076,
+   "categories": [
+    "fabric",
+    "optimization",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.8",
+    "1.21.9",
+    "22w42a",
+    "22w43a",
+    "22w44a",
+    "22w45a",
+    "22w46a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3"
+   ],
+   "modrinth": "https://modrinth.com/mod/fastquit"
+  },
+  {
+   "id": "5aaWibi9",
+   "slug": "trinkets",
+   "title": "Trinkets",
+   "description": "A data-driven accessory mod",
+   "author": "Emi",
+   "icon": "https://cdn.modrinth.com/data/5aaWibi9/icon.png",
+   "downloads": 26297005,
+   "categories": [
+    "equipment",
+    "fabric",
+    "library",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.19.2",
+    "1.19.3",
+    "1.19.4",
+    "1.20",
+    "1.20.1",
+    "1.20.2",
+    "1.20.3",
+    "1.20.4",
+    "1.20.5",
+    "1.20.6",
+    "1.21",
+    "1.21.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/trinkets"
+  },
+  {
+   "id": "8oi3bsk5",
+   "slug": "terralith",
+   "title": "Terralith",
+   "description": "Explore almost 100 new biomes consisting of both realism and light fantasy, using just Vanilla blocks. Complete with several immersive structures to compliment the overhauled terrain.",
+   "author": "Starmute",
+   "icon": "https://cdn.modrinth.com/data/8oi3bsk5/1959d924a1088944bbf07a06ba523726112d7e7a_96.webp",
+   "downloads": 26258643,
+   "categories": [
+    "datapack",
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "worldgen"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/terralith"
+  },
+  {
+   "id": "idMHQ4n2",
+   "slug": "customskinloader",
+   "title": "CustomSkinLoader",
+   "description": "Custom Skin Loader mod for Minecraft.",
+   "author": "xfl03",
+   "icon": "https://cdn.modrinth.com/data/idMHQ4n2/icon.png",
+   "downloads": 26257445,
+   "categories": [
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "22w43a",
+    "22w44a",
+    "22w45a",
+    "22w46a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1",
+    "3D-Shareware-v1.34"
+   ],
+   "modrinth": "https://modrinth.com/mod/customskinloader"
+  },
+  {
+   "id": "b1ZV3DIJ",
+   "slug": "athena-ctm",
+   "title": "Athena",
+   "description": "A crossplatform (Forge/Fabric) solution to connected block textures for 1.19.4+",
+   "author": "CodexAdrian",
+   "icon": "https://cdn.modrinth.com/data/b1ZV3DIJ/3dec7dd828894a4c5c6d98eaf960e9a418647b55_96.webp",
+   "downloads": 26159110,
+   "categories": [
+    "decoration",
+    "fabric",
+    "forge",
+    "library",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21",
+    "1.21.1",
+    "1.21.3",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/athena-ctm"
+  },
+  {
+   "id": "l6YH9Als",
+   "slug": "spark",
+   "title": "spark",
+   "description": "spark is a performance profiler for Minecraft clients, servers and proxies.",
+   "author": "lucko",
+   "icon": "https://cdn.modrinth.com/data/l6YH9Als/61a777dd08a8447ac93e8b6372e6d27d48cd1e1a_96.webp",
+   "downloads": 26124977,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/spark"
+  },
+  {
+   "id": "DnNYdJsx",
+   "slug": "chatanimation",
+   "title": "Chat Animation [Smooth Chat]",
+   "description": "Makes chat messages appear with a smooth animation.",
+   "author": "Ezzenix",
+   "icon": "https://cdn.modrinth.com/data/DnNYdJsx/f6b2002ed12e72c4d74d56b80fe768ae96cd4d24_96.webp",
+   "downloads": 26061774,
+   "categories": [
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "social"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/chatanimation"
+  },
+  {
+   "id": "89Wsn8GD",
+   "slug": "capes",
+   "title": "Capes",
+   "description": "Lets you use capes from OptiFine, LabyMod and other cape mods",
+   "author": "caelthecolher",
+   "icon": "https://cdn.modrinth.com/data/89Wsn8GD/icon.png",
+   "downloads": 25791343,
+   "categories": [
+    "fabric",
+    "forge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge"
+   ],
+   "gameVersions": [
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/capes"
+  },
+  {
+   "id": "SaCpeal4",
+   "slug": "comforts",
+   "title": "Comforts",
+   "description": "Adds sleeping bags and hammocks for, respectively, portability and turning day to night, without setting new spawns. Comes in 16 different colors!",
+   "author": "TheIllusiveC4",
+   "icon": "https://cdn.modrinth.com/data/SaCpeal4/ed4840f0c9a30e04ad88413bd82cd762dd6ec95d.png",
+   "downloads": 25673825,
+   "categories": [
+    "adventure",
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21",
+    "1.21.1",
+    "1.21.10",
+    "1.21.11",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1.2",
+    "26.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/comforts"
+  },
+  {
+   "id": "EltpO5cN",
+   "slug": "lootr",
+   "title": "Lootr",
+   "description": "A mod that makes it so nobody misses out on Loot! All loot chests are instanced per player and visually unique.",
+   "author": "noobanidus",
+   "icon": "https://cdn.modrinth.com/data/EltpO5cN/3dc915eb1bbcd65654c17eb3870de4aba055d0c6_96.webp",
+   "downloads": 25634699,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "22w24a",
+    "26.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/lootr"
+  },
+  {
+   "id": "WwbubTsV",
+   "slug": "yosbr",
+   "title": "Your Options Shall Be Respected (YOSBR)",
+   "description": "Your options shall be respected.",
+   "author": "shedaniel",
+   "icon": "https://cdn.modrinth.com/data/WwbubTsV/08ee1a97db9303b646e7464f55949735cf57e6e8_96.webp",
+   "downloads": 25631430,
+   "categories": [
+    "fabric",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "gameVersions": [
+    "26.3-snapshot-1",
+    "26.3-snapshot-10",
+    "26.3-snapshot-2",
+    "26.3-snapshot-3",
+    "26.3-snapshot-4",
+    "26.3-snapshot-5",
+    "26.3-snapshot-6",
+    "26.3-snapshot-7",
+    "26.3-snapshot-8",
+    "26.3-snapshot-9",
+    "26.4-snapshot-1",
+    "26w14a"
+   ],
+   "modrinth": "https://modrinth.com/mod/yosbr"
+  },
+  {
+   "id": "Xy8aRQKS",
+   "slug": "physicsmod",
+   "title": "Physics Mod",
+   "description": "Welcome to a more destructive Minecraft than you've ever seen before!",
+   "author": "haubna",
+   "icon": "https://cdn.modrinth.com/data/Xy8aRQKS/9368cdc9121aa1589afbb6440329a90dbb8daf20.gif",
+   "downloads": 25329529,
+   "categories": [
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "26.4",
+    "26.4-pre-2",
+    "26.4-pre-3",
+    "26.4-rc-1",
+    "26.4-snapshot-10",
+    "26.4-snapshot-3",
+    "26.4-snapshot-4",
+    "26.4-snapshot-5",
+    "26.4-snapshot-6",
+    "26.4-snapshot-7",
+    "26.4-snapshot-8",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/physicsmod"
+  },
+  {
+   "id": "gF3BGWvG",
+   "slug": "open-parties-and-claims",
+   "title": "Open Parties and Claims",
+   "description": "Adds the ability to claim chunks and make player parties, integrates with Xaero's Minimap and World Map",
+   "author": "thexaero",
+   "icon": "https://cdn.modrinth.com/data/gF3BGWvG/410c5443b268912b11709e7d03dd9ec3fda38ea5.png",
+   "downloads": 25160800,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.6",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.3-rc-2",
+    "26.3-rc-3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/open-parties-and-claims"
+  },
+  {
+   "id": "Z2mXHnxP",
+   "slug": "yungs-better-nether-fortresses",
+   "title": "YUNG's Better Nether Fortresses",
+   "description": "A complete redesign of Minecraft's Nether fortresses!",
+   "author": "YUNGNICKYOUNG",
+   "icon": "https://cdn.modrinth.com/data/Z2mXHnxP/3c88dd70c00b5e47addd9fdeba53a7c96076088d_96.webp",
+   "downloads": 25111618,
+   "categories": [
+    "adventure",
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge",
+    "worldgen"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.18.2",
+    "1.19.2",
+    "1.19.3",
+    "1.19.4",
+    "1.20",
+    "1.20.1",
+    "1.20.4",
+    "1.21",
+    "1.21.1",
+    "1.21.4",
+    "26.1.1",
+    "26.1.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/yungs-better-nether-fortresses"
+  },
+  {
+   "id": "BAscRYKm",
+   "slug": "chipped",
+   "title": "Chipped",
+   "description": "Every block deserves a friend.",
+   "author": "CodexAdrian",
+   "icon": "https://cdn.modrinth.com/data/BAscRYKm/4faa514b4824672a0877d026bcd5a94bc8aad985_96.webp",
+   "downloads": 24902796,
+   "categories": [
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.18.2",
+    "1.19.2",
+    "1.20",
+    "1.20.1",
+    "1.20.4",
+    "1.21",
+    "1.21.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/chipped"
+  },
+  {
+   "id": "sk9knFPE",
+   "slug": "rhino",
+   "title": "Rhino",
+   "description": "A fork of Mozilla's Rhino library, modified for use in mods",
+   "author": "Lat",
+   "icon": "https://cdn.modrinth.com/data/sk9knFPE/fd4ab05472a7e28fbd62054e5640ef61308cc4a6_96.webp",
+   "downloads": 24901854,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.11",
+    "1.21.2",
+    "1.21.3",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/rhino"
+  },
+  {
+   "id": "XeEZ3fK2",
+   "slug": "freecam",
+   "title": "Freecam",
+   "description": "A highly customizable freecam mod.",
+   "author": "hashalite",
+   "icon": "https://cdn.modrinth.com/data/XeEZ3fK2/9529a900a2aa6ed56c1b3167f165bac91b3acd6e_96.webp",
+   "downloads": 24851132,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/freecam"
+  },
+  {
+   "id": "v3CYg2V9",
+   "slug": "drippy-loading-screen",
+   "title": "Drippy Loading Screen",
+   "description": "Addon for FancyMenu to customize the loading screen.",
+   "author": "Keksuccino",
+   "icon": "https://cdn.modrinth.com/data/v3CYg2V9/827d193a7e102b2c860683f55bb468dd34e8ee51_96.webp",
+   "downloads": 24748959,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.11",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/drippy-loading-screen"
+  },
+  {
+   "id": "nrikgvxm",
+   "slug": "particle-rain",
+   "title": "Particle Rain",
+   "description": "Replaces weather with prettier particle effects",
+   "author": "PigCart",
+   "icon": "https://cdn.modrinth.com/data/nrikgvxm/e637304d1bec07c39e833d810aa4bdbb9703bf95_96.webp",
+   "downloads": 24682289,
+   "categories": [
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1-snapshot-1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1",
+    "26w14a"
+   ],
+   "modrinth": "https://modrinth.com/mod/particle-rain"
+  },
+  {
+   "id": "lOOpEntO",
+   "slug": "attributefix",
+   "title": "AttributeFix",
+   "description": "Removes arbitrary limits on Minecraft's attribute system. Fixes MANY mods!",
+   "author": "Darkhax",
+   "icon": "https://cdn.modrinth.com/data/lOOpEntO/68a2de475417c87817e11f49beaa903e4774ca20_96.webp",
+   "downloads": 24482309,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/attributefix"
+  },
+  {
+   "id": "o1C1Dkj5",
+   "slug": "yungs-better-dungeons",
+   "title": "YUNG's Better Dungeons",
+   "description": "A complete redesign of Minecraft's dungeons!",
+   "author": "YUNGNICKYOUNG",
+   "icon": "https://cdn.modrinth.com/data/o1C1Dkj5/9b54b2d932a5a5b6565c93814935c04902f3179b_96.webp",
+   "downloads": 24351834,
+   "categories": [
+    "adventure",
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge",
+    "worldgen"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.19.2",
+    "1.19.3",
+    "1.19.4",
+    "1.20",
+    "1.20.1",
+    "1.20.4",
+    "1.21",
+    "1.21.1",
+    "1.21.4",
+    "26.1.1",
+    "26.1.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/yungs-better-dungeons"
+  },
+  {
+   "id": "ufdDoWPd",
+   "slug": "kiwi",
+   "title": "Kiwi 🥝",
+   "description": "Minecraft modding library",
+   "author": "Snownee",
+   "icon": "https://cdn.modrinth.com/data/ufdDoWPd/c8271bb2f34ff7af3768f103d50bceee8435b49c_96.webp",
+   "downloads": 24338738,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.20.6",
+    "1.21",
+    "1.21.1",
+    "24w11a",
+    "24w12a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/kiwi"
+  },
+  {
+   "id": "Gi02250Z",
+   "slug": "almanac",
+   "title": "Almanac",
+   "description": "Almanac is a library used by my mods with mostly loader independent shared code between multiple mods to avoid duplication of code.",
+   "author": "frikinjay",
+   "icon": "https://cdn.modrinth.com/data/Gi02250Z/f0bb3148fcb735bb989ef5723d199114e1f24542.png",
+   "downloads": 24309621,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "26.4-snapshot-10",
+    "26.4-snapshot-2",
+    "26.4-snapshot-3",
+    "26.4-snapshot-4",
+    "26.4-snapshot-5",
+    "26.4-snapshot-6",
+    "26.4-snapshot-7",
+    "26.4-snapshot-8",
+    "26.4-snapshot-9",
+    "26.4.1",
+    "26.4.1-rc-1",
+    "26.4.1-rc-2"
+   ],
+   "modrinth": "https://modrinth.com/mod/almanac"
+  },
+  {
+   "id": "umyGl7zF",
+   "slug": "kubejs",
+   "title": "KubeJS",
+   "description": "Edit recipes, add new custom items, script world events, all in JavaScript!",
+   "author": "Lat",
+   "icon": "https://cdn.modrinth.com/data/umyGl7zF/ced768ee05e293837a24eacf00838061e02964a0_96.webp",
+   "downloads": 24081263,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.18.2",
+    "1.19",
+    "1.19.2",
+    "1.20.1",
+    "1.20.4",
+    "1.21",
+    "1.21.1",
+    "26.1.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/kubejs"
+  },
+  {
+   "id": "3dT9sgt4",
+   "slug": "yungs-better-ocean-monuments",
+   "title": "YUNG's Better Ocean Monuments",
+   "description": "A complete redesign of Minecraft's ocean monuments!",
+   "author": "YUNGNICKYOUNG",
+   "icon": "https://cdn.modrinth.com/data/3dT9sgt4/05c04c64ab9e5bf523701fa7bc0ac54adec25337_96.webp",
+   "downloads": 24007636,
+   "categories": [
+    "adventure",
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge",
+    "worldgen"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.19.2",
+    "1.19.3",
+    "1.19.4",
+    "1.20",
+    "1.20.1",
+    "1.20.4",
+    "1.21",
+    "1.21.1",
+    "1.21.4",
+    "26.1.1",
+    "26.1.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/yungs-better-ocean-monuments"
+  },
+  {
+   "id": "ix1qq8Ux",
+   "slug": "crash-assistant",
+   "title": "Crash Assistant",
+   "description": "Shows a GUI after Minecraft crashes, immediately showing and analyzing all affected logs.",
+   "author": "KostromDan",
+   "icon": "https://cdn.modrinth.com/data/ix1qq8Ux/0850872f4de156ee91a8b1d1f71615cb4615bfa4_96.webp",
+   "downloads": 23792886,
+   "categories": [
+    "fabric",
+    "forge",
+    "legacy-fabric",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "26.1-snapshot-7",
+    "26.1-snapshot-8",
+    "26.1-snapshot-9",
+    "26.1.1",
+    "26.1.1-rc-1",
+    "26.1.2",
+    "26.1.2-rc-1",
+    "26.2",
+    "26.2-snapshot-1",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/crash-assistant"
+  },
+  {
+   "id": "3sjzyvGR",
+   "slug": "modern-ui",
+   "title": "Modern UI",
+   "description": "Modern desktop graphics application framework and low-level 3D graphics engine",
+   "author": "BloCamLimb",
+   "icon": "https://cdn.modrinth.com/data/3sjzyvGR/7967a20b1dc7e7bfd63aced5a2a20d8fde812c78_96.webp",
+   "downloads": 23725514,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "optimization",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.20.6",
+    "1.21",
+    "1.21.1",
+    "1.21.2",
+    "1.21.3",
+    "1.21.4",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "26.1",
+    "26.1.1",
+    "26.1.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/modern-ui"
+  },
+  {
+   "id": "G1s2WpNo",
+   "slug": "better-third-person",
+   "title": "Better Third Person",
+   "description": "Improves third person camera view.",
+   "author": "Socolio",
+   "icon": "https://cdn.modrinth.com/data/G1s2WpNo/icon.png",
+   "downloads": 23557603,
+   "categories": [
+    "fabric",
+    "forge",
+    "game-mechanics",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.20.2",
+    "1.20.3",
+    "1.20.4",
+    "1.21",
+    "1.21.1",
+    "1.21.2",
+    "1.21.3",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8"
+   ],
+   "modrinth": "https://modrinth.com/mod/better-third-person"
+  },
+  {
+   "id": "SNVQ2c0g",
+   "slug": "mru",
+   "title": "MRU",
+   "description": "A library mod used by Cassian and IMB11's mods to function.",
+   "author": "IMB11",
+   "icon": "https://cdn.modrinth.com/data/SNVQ2c0g/82339bfc8a0a3a6a3c376f5c29555a378379cfa0_96.webp",
+   "downloads": 23269007,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "26.1.2",
+    "26.2",
+    "26.2-rc-1",
+    "26.2-rc-2",
+    "26.3",
+    "26.3-rc-1",
+    "26.3-rc-2",
+    "26.3-snapshot-2",
+    "26.3-snapshot-6",
+    "26.3-snapshot-7",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/mru"
+  },
+  {
+   "id": "ZcR9weSm",
+   "slug": "dynamiccrosshair",
+   "title": "Dynamic Crosshair",
+   "description": "A mod that hides or changes the crosshair dependent on context",
+   "author": "Crendgrim",
+   "icon": "https://cdn.modrinth.com/data/ZcR9weSm/8da8af58ca961f937bd05d41dcefa26be7b5c182.png",
+   "downloads": 23179200,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/dynamiccrosshair"
+  },
+  {
+   "id": "rlloIFEV",
+   "slug": "travelersbackpack",
+   "title": "Traveler's Backpack",
+   "description": "Unique and upgradeable backpacks with customisation, Curios API/Trinkets integration and more!",
+   "author": "Tiviacz1337",
+   "icon": "https://cdn.modrinth.com/data/rlloIFEV/271b2133a315ee3d864ea5a429472f0e71591fe3_96.webp",
+   "downloads": 23014475,
+   "categories": [
+    "adventure",
+    "equipment",
+    "fabric",
+    "forge",
+    "neoforge",
+    "storage"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/travelersbackpack"
+  },
+  {
+   "id": "tpehi7ww",
+   "slug": "dungeons-and-taverns",
+   "title": "Dungeons and Taverns",
+   "description": "A Structure Datapack adding dungeons, taverns and other structures to find while you explore the world.",
+   "author": "NovaWostra",
+   "icon": "https://cdn.modrinth.com/data/tpehi7ww/429ba22d212868940cdd82465df949ac51c9791e_96.webp",
+   "downloads": 22992167,
+   "categories": [
+    "adventure",
+    "datapack",
+    "fabric",
+    "forge",
+    "neoforge",
+    "worldgen"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "23w43b",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4"
+   ],
+   "modrinth": "https://modrinth.com/mod/dungeons-and-taverns"
+  },
+  {
+   "id": "M08ruV16",
+   "slug": "bobby",
+   "title": "Bobby",
+   "description": "Allows for render distances greater than the server's view-distance",
+   "author": "Johni0702",
+   "icon": "https://cdn.modrinth.com/data/M08ruV16/icon.png",
+   "downloads": 22916152,
+   "categories": [
+    "fabric"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "gameVersions": [
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4"
+   ],
+   "modrinth": "https://modrinth.com/mod/bobby"
+  },
+  {
+   "id": "TyCTlI4b",
+   "slug": "sophisticated-backpacks",
+   "title": "Sophisticated Backpacks",
+   "description": "Yet another backpack mod this time with backpack you can place in world, color in different color combinations, upgrade with more inventory and enhance with many functional upgrades",
+   "author": "P3pp3rF1y",
+   "icon": "https://cdn.modrinth.com/data/TyCTlI4b/e31c7e2f8769d317339e25b2a8d1b40fbf312729_96.webp",
+   "downloads": 22642401,
+   "categories": [
+    "forge",
+    "neoforge",
+    "storage"
+   ],
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.1",
+    "1.21.10",
+    "1.21.11",
+    "1.21.4",
+    "1.21.5",
+    "1.21.8",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/sophisticated-backpacks"
+  },
+  {
+   "id": "Es5v4eyq",
+   "slug": "sodium-options-api",
+   "title": "Sodium Options API",
+   "description": "Config API for adding Sodium options with a better categories menu",
+   "author": "ol1v3",
+   "icon": "https://cdn.modrinth.com/data/Es5v4eyq/7bff17babb498584c0edd74211d97435b651c11f_96.webp",
+   "downloads": 22491967,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "optimization",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.18.2",
+    "1.19.2",
+    "1.20",
+    "1.20.1",
+    "1.21.1",
+    "1.21.4",
+    "1.21.5",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/sodium-options-api"
+  },
+  {
+   "id": "HjmxVlSr",
+   "slug": "yungs-better-mineshafts",
+   "title": "YUNG's Better Mineshafts",
+   "description": "A long-awaited and much-needed abandoned mineshaft overhaul!",
+   "author": "YUNGNICKYOUNG",
+   "icon": "https://cdn.modrinth.com/data/HjmxVlSr/4e41ef8344db48b8368cd3d6f35844c8a619f446_96.webp",
+   "downloads": 22457911,
+   "categories": [
+    "adventure",
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge",
+    "worldgen"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.19.2",
+    "1.19.3",
+    "1.19.4",
+    "1.20",
+    "1.20.1",
+    "1.20.4",
+    "1.21",
+    "1.21.1",
+    "1.21.4",
+    "26.1.1",
+    "26.1.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/yungs-better-mineshafts"
+  },
+  {
+   "id": "PRN43VSY",
+   "slug": "animatica",
+   "title": "Animatica",
+   "description": "A mod implementing the OptiFine/MCPatcher animated texture format",
+   "author": "FoundationGames",
+   "icon": "https://cdn.modrinth.com/data/PRN43VSY/a3e7ee6b63650e8ec58b78e9348e5e64d7ccad89_96.webp",
+   "downloads": 22381587,
+   "categories": [
+    "decoration",
+    "fabric",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.20.2",
+    "1.20.3",
+    "1.20.4",
+    "1.20.5",
+    "1.20.6",
+    "1.21",
+    "1.21.1",
+    "1.21.2",
+    "1.21.3",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6"
+   ],
+   "modrinth": "https://modrinth.com/mod/animatica"
+  },
+  {
+   "id": "XZNI4Cpy",
+   "slug": "toms-storage",
+   "title": "Tom's Simple Storage Mod",
+   "description": "Simple vanilla style storage mod",
+   "author": "tom5454",
+   "icon": "https://cdn.modrinth.com/data/XZNI4Cpy/1949d7adbf962ac86912608edfb93fa5342bffd6_96.webp",
+   "downloads": 22341708,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "storage"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "23w43a",
+    "23w51b",
+    "24w03b",
+    "24w10a",
+    "24w12a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/toms-storage"
+  },
+  {
+   "id": "nmoqTijg",
+   "slug": "sophisticated-core",
+   "title": "Sophisticated Core",
+   "description": "Library mod for Sophisticated mods",
+   "author": "P3pp3rF1y",
+   "icon": "https://cdn.modrinth.com/data/nmoqTijg/83f980596761b59f5c3e4e4d2c90d031d9d69ff6.png",
+   "downloads": 22200902,
+   "categories": [
+    "forge",
+    "library",
+    "neoforge",
+    "storage"
+   ],
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.1",
+    "1.21.10",
+    "1.21.11",
+    "1.21.4",
+    "1.21.5",
+    "1.21.8",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/sophisticated-core"
+  },
+  {
+   "id": "z9Ve58Ih",
+   "slug": "yungs-better-jungle-temples",
+   "title": "YUNG's Better Jungle Temples",
+   "description": "A complete redesign of Minecraft's jungle temples!",
+   "author": "YUNGNICKYOUNG",
+   "icon": "https://cdn.modrinth.com/data/z9Ve58Ih/a142b7d112fe6812592de7db2d2badb1398100a7_96.webp",
+   "downloads": 22082934,
+   "categories": [
+    "adventure",
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge",
+    "worldgen"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.19.2",
+    "1.19.4",
+    "1.20",
+    "1.20.1",
+    "1.20.4",
+    "1.21",
+    "1.21.1",
+    "1.21.4",
+    "26.1.1",
+    "26.1.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/yungs-better-jungle-temples"
+  },
+  {
+   "id": "fALzjamp",
+   "slug": "chunky",
+   "title": "Chunky",
+   "description": "Pre-generates chunks, quickly and efficiently",
+   "author": "pop4959",
+   "icon": "https://cdn.modrinth.com/data/fALzjamp/e1954413665e57b7bae1feef44eda530270c7d47_96.webp",
+   "downloads": 22054564,
+   "categories": [
+    "bukkit",
+    "fabric",
+    "folia",
+    "forge",
+    "neoforge",
+    "optimization",
+    "paper",
+    "spigot",
+    "sponge",
+    "utility",
+    "worldgen"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/chunky"
+  },
+  {
+   "id": "n6PXGAoM",
+   "slug": "better-stats",
+   "title": "Better Statistics Screen",
+   "description": "A Minecraft mod that improves the statistics screen and makes it more useful.",
+   "author": "TheCSDev",
+   "icon": "https://cdn.modrinth.com/data/n6PXGAoM/c5a85914f01be35575abe61c2d19d48e08581034_96.webp",
+   "downloads": 21770485,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.8",
+    "1.21.9",
+    "24w09a",
+    "24w13a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1",
+    "26w14a"
+   ],
+   "modrinth": "https://modrinth.com/mod/better-stats"
+  },
+  {
+   "id": "2BwBOmBQ",
+   "slug": "yungs-better-end-island",
+   "title": "YUNG's Better End Island",
+   "description": "An overhaul of the main End Island where the dragon fight takes place!",
+   "author": "YUNGNICKYOUNG",
+   "icon": "https://cdn.modrinth.com/data/2BwBOmBQ/78c665ae3617a5b7e8902242b480d7f71ef04307_96.webp",
+   "downloads": 21762381,
+   "categories": [
+    "adventure",
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge",
+    "worldgen"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.18.2",
+    "1.19.2",
+    "1.19.4",
+    "1.20",
+    "1.20.1",
+    "1.20.4",
+    "1.21",
+    "1.21.1",
+    "1.21.4",
+    "26.1.1",
+    "26.1.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/yungs-better-end-island"
+  },
+  {
+   "id": "PxQSWIcD",
+   "slug": "sodium-dynamic-lights",
+   "title": "Sodium Dynamic Lights",
+   "description": "Multiloader port of LambDynLights that adds Sodium options integration",
+   "author": "ol1v3",
+   "icon": "https://cdn.modrinth.com/data/PxQSWIcD/a5ab5515213391934e18baaf487c87e4b24ebfa3_96.webp",
+   "downloads": 21479921,
+   "categories": [
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge",
+    "optimization"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.18.2",
+    "1.19.2",
+    "1.20",
+    "1.20.1",
+    "1.21.1",
+    "1.21.4",
+    "1.21.5",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/sodium-dynamic-lights"
+  },
+  {
+   "id": "6iTJugQR",
+   "slug": "amendments",
+   "title": "Amendments",
+   "description": "Many changes to vanilla blocks",
+   "author": "MehVahdJukaar",
+   "icon": "https://cdn.modrinth.com/data/6iTJugQR/46e156f1c798bfc3c18bd2a55567af1086674f02_96.webp",
+   "downloads": 21452559,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.20",
+    "1.20.1",
+    "1.20.2",
+    "1.20.3",
+    "1.20.4",
+    "1.21",
+    "1.21.1",
+    "26.1.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/amendments"
+  },
+  {
+   "id": "p8RJPJIC",
+   "slug": "ixeris",
+   "title": "Ixeris",
+   "description": "Buffered raw input and threaded event polling",
+   "author": "decce6",
+   "icon": "https://cdn.modrinth.com/data/p8RJPJIC/4ca312df105cb246a91f5b782bfd863930d8888f_96.webp",
+   "downloads": 21395383,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "optimization",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "26.2-snapshot-7",
+    "26.2-snapshot-8",
+    "26.3",
+    "26.3-snapshot-1",
+    "26.3-snapshot-2",
+    "26.3-snapshot-4",
+    "26.3-snapshot-5",
+    "26.3-snapshot-6",
+    "26.3-snapshot-7",
+    "26.3-snapshot-8",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/ixeris"
+  },
+  {
+   "id": "HaaH232J",
+   "slug": "yeetus-experimentus",
+   "title": "Yeetus Experimentus",
+   "description": "Disable's the Experimental Settings popup, which appears when you create or load world.",
+   "author": "Sunekaer",
+   "icon": "https://cdn.modrinth.com/data/HaaH232J/6aee853f7f555ec6b033176fea8b78494cb538c1_96.webp",
+   "downloads": 21264831,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "utility",
+    "worldgen"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.2",
+    "1.21.3",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.2",
+    "26.3",
+    "26.4"
+   ],
+   "modrinth": "https://modrinth.com/mod/yeetus-experimentus"
+  },
+  {
+   "id": "sGmHWmeL",
+   "slug": "mixintrace",
+   "title": "MixinTrace",
+   "description": "Adds a list of mixins in the stack trace to crash reports ",
+   "author": "comp500",
+   "icon": "https://cdn.modrinth.com/data/sGmHWmeL/12ba031116f1f516cd750bacfa9c897947adb578_96.webp",
+   "downloads": 21217760,
+   "categories": [
+    "fabric",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.20.6",
+    "1.21",
+    "1.21.1",
+    "20w27a",
+    "20w28a",
+    "20w29a",
+    "20w30a",
+    "20w45a",
+    "20w46a",
+    "20w48a",
+    "20w49a",
+    "20w51a"
+   ],
+   "modrinth": "https://modrinth.com/mod/mixintrace"
+  },
+  {
+   "id": "4WWQxlQP",
+   "slug": "servercore",
+   "title": "ServerCore",
+   "description": "A mod that aims to optimize the minecraft server.",
+   "author": "Wesley1808",
+   "icon": "https://cdn.modrinth.com/data/4WWQxlQP/5207e4657a1d0e929506a8c07491a42fa73b0a29_96.webp",
+   "downloads": 21202441,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "optimization",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/servercore"
+  },
+  {
+   "id": "3qAYkBMB",
+   "slug": "polytone",
+   "title": "Polytone",
+   "description": "Customize Map Color, Block Colors, Colormaps and Block Sounds, Biome Colors, dynamic colored lights, Dye Colors. Supports Optifine format. For Resource Packs",
+   "author": "MehVahdJukaar",
+   "icon": "https://cdn.modrinth.com/data/3qAYkBMB/828636188cd2427eb1158dd1e0bddd42d318ccbf_96.webp",
+   "downloads": 21175512,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.10",
+    "1.21.11",
+    "1.21.2",
+    "1.21.3",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "26.1.2",
+    "26.2",
+    "26.3"
+   ],
+   "modrinth": "https://modrinth.com/mod/polytone"
+  },
+  {
+   "id": "RSeLon5O",
+   "slug": "particle-core",
+   "title": "Particle Core",
+   "description": "Particle optimizations: Culling, rendering optimizations, configurable particle-type-specific spawn reduction, and potion particle disabling. Compatible with Sodium, improves performance over Sodium alone.",
+   "author": "fzzyhmstrs",
+   "icon": "https://cdn.modrinth.com/data/RSeLon5O/147110a6a4457b2f287f68fc626771f0f8ef2cde_96.webp",
+   "downloads": 21123332,
+   "categories": [
+    "fabric",
+    "forge",
+    "game-mechanics",
+    "neoforge",
+    "optimization",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/particle-core"
+  },
+  {
+   "id": "ZouiUX7t",
+   "slug": "sound",
+   "title": "Sounds",
+   "description": "Configurable new sound effects for blocks, items, inventories, chat and more.",
+   "author": "IMB11",
+   "icon": "https://cdn.modrinth.com/data/ZouiUX7t/b6ae84ea14654245f58856722473afeddf72360c_96.webp",
+   "downloads": 21018559,
+   "categories": [
+    "fabric",
+    "forge",
+    "game-mechanics",
+    "neoforge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/sound"
+  },
+  {
+   "id": "KjL0jE2w",
+   "slug": "enhancedvisuals",
+   "title": "EnhancedVisuals",
+   "description": "Feel the pain!",
+   "author": "creativemd",
+   "icon": "https://cdn.modrinth.com/data/KjL0jE2w/94613d78601f0b6b0c6e95f8eddd7d58738ac449_96.webp",
+   "downloads": 21018197,
+   "categories": [
+    "adventure",
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.10",
+    "1.21.11",
+    "1.21.4",
+    "1.21.5",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/enhancedvisuals"
+  },
+  {
+   "id": "rOUBggPv",
+   "slug": "supermartijn642s-core-lib",
+   "title": "SuperMartijn642's Core Lib",
+   "description": "SuperMartijn642's Core Lib adds lots of basic implementations that allow for similar code between different Minecraft versions!",
+   "author": "SuperMartijn642",
+   "icon": "https://cdn.modrinth.com/data/rOUBggPv/e745e719d7fe2aa0335d819ca9c97defbf2e0bcb_96.webp",
+   "downloads": 20712801,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/supermartijn642s-core-lib"
+  },
+  {
+   "id": "3qsfQtE9",
+   "slug": "fabrishot",
+   "title": "Fabrishot",
+   "description": "Take insanely large screenshots because why not",
+   "author": "ramidzkh",
+   "icon": "https://cdn.modrinth.com/data/3qsfQtE9/icon.png",
+   "downloads": 20528236,
+   "categories": [
+    "fabric",
+    "utility"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "gameVersions": [
+    "1.21.3",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3"
+   ],
+   "modrinth": "https://modrinth.com/mod/fabrishot"
+  },
+  {
+   "id": "cl223EMc",
+   "slug": "cristel-lib",
+   "title": "Cristel Lib",
+   "description": "A Library mod for easy structure config and runtime datapacks.",
+   "author": "Cristelknight",
+   "icon": "https://cdn.modrinth.com/data/cl223EMc/22b1072af55724911840b93a30cf8d3b3fc514bf_96.webp",
+   "downloads": 20497252,
+   "categories": [
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "quilt",
+    "worldgen"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.3",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4"
+   ],
+   "modrinth": "https://modrinth.com/mod/cristel-lib"
+  },
+  {
+   "id": "kYuIpRLv",
+   "slug": "wavey-capes",
+   "title": "Wavey Capes",
+   "description": "The cape shouldn't be a static slab",
+   "author": "tr7zw",
+   "icon": "https://cdn.modrinth.com/data/kYuIpRLv/a51c297bdaf9685a23cc9994372fa8d45852b98b_96.webp",
+   "downloads": 20374127,
+   "categories": [
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "1.8.8",
+    "1.8.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/wavey-capes"
+  },
+  {
+   "id": "WEg59z5b",
+   "slug": "default-options",
+   "title": "Default Options",
+   "description": "Ship default options or keybinds without having to overwrite an existing options.txt.",
+   "author": "BlayTheNinth",
+   "icon": "https://cdn.modrinth.com/data/WEg59z5b/ce5654a0aaa534f6a7c203870c67d09c4b80aedb_96.webp",
+   "downloads": 20346983,
+   "categories": [
+    "fabric",
+    "forge",
+    "management",
+    "neoforge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/default-options"
+  },
+  {
+   "id": "yD9qW65f",
+   "slug": "chloride",
+   "title": "(Sodium) Chloride",
+   "description": "Gives Sodium additional Performance and Quality features for a tasteful experience",
+   "author": "SrRapero720",
+   "icon": "https://cdn.modrinth.com/data/yD9qW65f/250a2ffc6d59e30d49aaaf65d62b94db5de80978_96.webp",
+   "downloads": 20346869,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "optimization"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.18.2",
+    "1.19.2",
+    "1.20.1",
+    "1.20.4",
+    "1.21.1",
+    "1.21.11",
+    "1.21.5",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4"
+   ],
+   "modrinth": "https://modrinth.com/mod/chloride"
+  },
+  {
+   "id": "kidLKymU",
+   "slug": "yungs-better-strongholds",
+   "title": "YUNG's Better Strongholds",
+   "description": "A complete redesign of Minecraft's strongholds!",
+   "author": "YUNGNICKYOUNG",
+   "icon": "https://cdn.modrinth.com/data/kidLKymU/bfb3cac4ca4d7d891fbbcb34a1d61eaa1d6f3e9a_96.webp",
+   "downloads": 20231564,
+   "categories": [
+    "adventure",
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge",
+    "worldgen"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.19.2",
+    "1.19.3",
+    "1.19.4",
+    "1.20",
+    "1.20.1",
+    "1.20.4",
+    "1.21",
+    "1.21.1",
+    "1.21.4",
+    "26.1.1",
+    "26.1.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/yungs-better-strongholds"
+  },
+  {
+   "id": "m5T5xmUy",
+   "slug": "bettergrassify",
+   "title": "BetterGrassify",
+   "description": "Gamers can finally touch grass!?\n\nOptiFine's Fancy and Fast better grass implemented on Fabric and NeoForge!",
+   "author": "UltimatChamp",
+   "icon": "https://cdn.modrinth.com/data/m5T5xmUy/a69f6abbc0c2007e7b630f55f797c505c23c11f5_96.webp",
+   "downloads": 20165179,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "optimization",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4"
+   ],
+   "modrinth": "https://modrinth.com/mod/bettergrassify"
+  },
+  {
+   "id": "Dk6su9JN",
+   "slug": "cut-through",
+   "title": "Cut Through",
+   "description": "Cleanly swing through transparent blocks like tall grass to hit mobs without breaking said block.",
+   "author": "Fuzs",
+   "icon": "https://cdn.modrinth.com/data/Dk6su9JN/7d3394c6c15bf9bdfe04fd25b317e237feac6c55_96.webp",
+   "downloads": 20130383,
+   "categories": [
+    "fabric",
+    "forge",
+    "game-mechanics",
+    "neoforge"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/cut-through"
+  },
+  {
+   "id": "Nv2fQJo5",
+   "slug": "replaymod",
+   "title": "ReplayMod",
+   "description": "A Minecraft Mod to record, relive and share your experience.",
+   "author": "Johni0702",
+   "icon": "https://cdn.modrinth.com/data/Nv2fQJo5/icon.png",
+   "downloads": 20078820,
+   "categories": [
+    "fabric",
+    "forge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge"
+   ],
+   "gameVersions": [
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "1.8",
+    "1.8.9",
+    "1.9.4",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3"
+   ],
+   "modrinth": "https://modrinth.com/mod/replaymod"
+  },
+  {
+   "id": "46KJle7n",
+   "slug": "l_enders-cataclysm",
+   "title": "L_Ender's Cataclysm",
+   "description": "Cataclysm is a mod that adds difficult dungeons, challenging boss-fights and powerful items.",
+   "author": "mcl_ender",
+   "icon": "https://cdn.modrinth.com/data/46KJle7n/4de43b519c4b4ce09c5a3155e908da446dbf455a_96.webp",
+   "downloads": 20003713,
+   "categories": [
+    "adventure",
+    "equipment",
+    "forge",
+    "mobs",
+    "neoforge"
+   ],
+   "loaders": [
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.19.2",
+    "1.20.1",
+    "1.21.1",
+    "1.21.5"
+   ],
+   "modrinth": "https://modrinth.com/mod/l_enders-cataclysm"
+  },
+  {
+   "id": "pJogNFap",
+   "slug": "paginatedadvancements",
+   "title": "Paginated Advancements & Custom Frames",
+   "description": "Better advancements screen",
+   "author": "DaFuqs",
+   "icon": "https://cdn.modrinth.com/data/pJogNFap/icon.png",
+   "downloads": 19962633,
+   "categories": [
+    "fabric",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/paginatedadvancements"
+  },
+  {
+   "id": "wnEe9KBa",
+   "slug": "vmp-fabric",
+   "title": "Very Many Players (Fabric)",
+   "description": "A Fabric mod designed to improve server performance at high playercounts.",
+   "author": "ishland",
+   "icon": "https://cdn.modrinth.com/data/wnEe9KBa/0bb4b66e80c6cca9c37f6f1021a94670d6f820dc_96.webp",
+   "downloads": 19811746,
+   "categories": [
+    "fabric",
+    "optimization"
+   ],
+   "loaders": [
+    "fabric"
+   ],
+   "gameVersions": [
+    "25w31a",
+    "26.1",
+    "26.1-rc-1",
+    "26.1-rc-2",
+    "26.1-rc-3",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.2-rc-2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/vmp-fabric"
+  },
+  {
+   "id": "DjLobEOy",
+   "slug": "towns-and-towers",
+   "title": "Towns and Towers",
+   "description": "Spice up your world with new villages, pillager outposts, and even new ships!",
+   "author": "Biban_Auriu",
+   "icon": "https://cdn.modrinth.com/data/DjLobEOy/f7f552ec019c9ad8b777c9ab5eecbb95da8707a0_96.webp",
+   "downloads": 19740460,
+   "categories": [
+    "adventure",
+    "datapack",
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "worldgen"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.3",
+    "1.21.4",
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4"
+   ],
+   "modrinth": "https://modrinth.com/mod/towns-and-towers"
+  },
+  {
+   "id": "1OE8wbN0",
+   "slug": "prism-lib",
+   "title": "Prism",
+   "description": "A library all about color! Provides lots of color-related functionality for dependent mods.",
+   "author": "Grend",
+   "icon": "https://cdn.modrinth.com/data/1OE8wbN0/2fecc17cdc6036b648f0defc7c9a85a6733be435_96.webp",
+   "downloads": 19729334,
+   "categories": [
+    "decoration",
+    "fabric",
+    "forge",
+    "library",
+    "neoforge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.20.5",
+    "1.20.6",
+    "1.21",
+    "1.21.1",
+    "1.21.11",
+    "1.21.3",
+    "1.21.4",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3"
+   ],
+   "modrinth": "https://modrinth.com/mod/prism-lib"
+  },
+  {
+   "id": "qJDfP7WN",
+   "slug": "main-menu-credits",
+   "title": "Main Menu Credits",
+   "description": "Adds a way of adding information to the user's title screen.",
+   "author": "isxander",
+   "icon": "https://cdn.modrinth.com/data/qJDfP7WN/e2acf6f5e78b9d5a868256cc95f77a35affdeb4b_96.webp",
+   "downloads": 19495209,
+   "categories": [
+    "fabric",
+    "library",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "22w17a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/main-menu-credits"
+  },
+  {
+   "id": "t5FRdP87",
+   "slug": "yungs-better-witch-huts",
+   "title": "YUNG's Better Witch Huts",
+   "description": "Adds overhauled witch huts to swamps!",
+   "author": "YUNGNICKYOUNG",
+   "icon": "https://cdn.modrinth.com/data/t5FRdP87/20d3e930ec0a010723df61df091160104294e0b0_96.webp",
+   "downloads": 19406972,
+   "categories": [
+    "adventure",
+    "decoration",
+    "fabric",
+    "forge",
+    "neoforge",
+    "worldgen"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.19.2",
+    "1.19.3",
+    "1.19.4",
+    "1.20",
+    "1.20.1",
+    "1.20.4",
+    "1.21",
+    "1.21.1",
+    "1.21.4",
+    "26.1.1",
+    "26.1.2"
+   ],
+   "modrinth": "https://modrinth.com/mod/yungs-better-witch-huts"
+  },
+  {
+   "id": "4sP0LXxp",
+   "slug": "veinminer-enchantment",
+   "title": "VeinMiner Enchantment",
+   "description": "Veinminer Addon - Adds vineminer enchantment to enchanting tables. Only tools with the enchantment can veinmine",
+   "author": "Miraculixx",
+   "icon": "https://cdn.modrinth.com/data/4sP0LXxp/1e37ba60062cf9455fc75d61c653a75d11825783.png",
+   "downloads": 19381008,
+   "categories": [
+    "datapack",
+    "equipment",
+    "fabric",
+    "folia",
+    "game-mechanics",
+    "neoforge",
+    "paper",
+    "purpur",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.5",
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1"
+   ],
+   "modrinth": "https://modrinth.com/mod/veinminer-enchantment"
+  },
+  {
+   "id": "9NM0dXub",
+   "slug": "advancement-plaques",
+   "title": "Advancement Plaques",
+   "description": "Replace those boring advancement popups with something flashier.",
+   "author": "Grend",
+   "icon": "https://cdn.modrinth.com/data/9NM0dXub/bb63f53585dd34679781c9964874dce8acdf6d26_96.webp",
+   "downloads": 19370482,
+   "categories": [
+    "adventure",
+    "fabric",
+    "forge",
+    "game-mechanics",
+    "neoforge",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge"
+   ],
+   "gameVersions": [
+    "1.20.5",
+    "1.20.6",
+    "1.21",
+    "1.21.1",
+    "1.21.11",
+    "1.21.3",
+    "1.21.4",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3"
+   ],
+   "modrinth": "https://modrinth.com/mod/advancement-plaques"
+  },
+  {
+   "id": "Eldc1g37",
+   "slug": "tcdcommons",
+   "title": "TCDCommons API",
+   "description": "TheCSDev's personal library mod for the Minecraft modding environment.",
+   "author": "TheCSDev",
+   "icon": "https://cdn.modrinth.com/data/Eldc1g37/36f2c7c76a7fc63e827bc20657853b7f1d9e4060.png",
+   "downloads": 18981062,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3",
+    "26.4",
+    "26.4.1",
+    "26w14a"
+   ],
+   "modrinth": "https://modrinth.com/mod/tcdcommons"
+  },
+  {
+   "id": "PWERr14M",
+   "slug": "i18nupdatemod",
+   "title": "I18nUpdateMod",
+   "description": "Brand new update mod for \"Minecraft Mod Language Package\".\n全新的「简体中文资源包」自动更新模组。",
+   "author": "xfl03",
+   "icon": "https://cdn.modrinth.com/data/PWERr14M/d2bbfcc25d25d92896d8b0b63face492310b3f4b.png",
+   "downloads": 18865835,
+   "categories": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "utility"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.8",
+    "1.8.8",
+    "1.8.9",
+    "1.9",
+    "1.9.4",
+    "23w03a",
+    "23w05a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3"
+   ],
+   "modrinth": "https://modrinth.com/mod/i18nupdatemod"
+  },
+  {
+   "id": "lWDHr9jE",
+   "slug": "tectonic",
+   "title": "Tectonic",
+   "description": "Terrain shaping brought to new heights, grander and more varied than ever before!",
+   "author": "Apollo",
+   "icon": "https://cdn.modrinth.com/data/lWDHr9jE/d8b3413f797479dcc0d8764756613e449a358a2e_96.webp",
+   "downloads": 18755444,
+   "categories": [
+    "adventure",
+    "datapack",
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt",
+    "worldgen"
+   ],
+   "loaders": [
+    "fabric",
+    "forge",
+    "neoforge",
+    "quilt"
+   ],
+   "gameVersions": [
+    "1.21.6",
+    "1.21.7",
+    "1.21.8",
+    "1.21.9",
+    "22w42a",
+    "23w03a",
+    "23w04a",
+    "26.1",
+    "26.1.1",
+    "26.1.2",
+    "26.2",
+    "26.3"
+   ],
+   "modrinth": "https://modrinth.com/mod/tectonic"
+  }
+ ]
+}
