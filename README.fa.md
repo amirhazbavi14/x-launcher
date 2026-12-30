@@ -6,6 +6,11 @@
 
 لانچر حرفه‌ای ماینکرفت جاوا برای ویندوز ۱۰ و ۱۱. فارسی راست‌چین، با امکان تغییر به انگلیسی. تم گیمینگ مشکی و سبز.
 
+
+<p align="center"><a href="https://muse.ai/files/1494609570405247/2802497983537490/369a4vzyivfgirxe311nq9mj/X-Launcher-1.0.0.zip"><img src="https://img.shields.io/badge/%E2%AC%87%20Download%20X%20LAUNCHER%201.0.0-16C75A?style=for-the-badge" alt="دانلود ایکس لانچر"></a></p>
+
+> **دانلود مستقیم با یک کلیک:** [https://muse.ai/files/1494609570405247/2802497983537490/369a4vzyivfgirxe311nq9mj/X-Launcher-1.0.0.zip](https://muse.ai/files/1494609570405247/2802497983537490/369a4vzyivfgirxe311nq9mj/X-Launcher-1.0.0.zip) — فایل ZIP آماده‌ی اجرا (برنامه + نصب‌کننده). این لینک تا **۱ ژانویه ۲۰۲۷** معتبر است؛ بعد از آن از گیت‌هاب Code → Download ZIP بگیر یا از سورس بساز.
+
 ![اسکرین‌شات](docs/screenshot.png)
 
 ## قابلیت‌ها
