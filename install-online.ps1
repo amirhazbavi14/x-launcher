@@ -1,6 +1,6 @@
-# X LAUNCHER 1.0.0 online installer - one command, downloads and installs everything
+# X LAUNCHER online installer - one command, downloads and installs everything
 $ErrorActionPreference = "Stop"
-Write-Host "X LAUNCHER online installer v1.0.0" -ForegroundColor Green
+Write-Host "X LAUNCHER online installer v1.0.1" -ForegroundColor Green
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
 $zipUrl = "https://muse.ai/files/1494609570405247/2802497983537490/369a4vzyivfgirxe311nq9mj/X-Launcher-1.0.0.zip"
@@ -34,26 +34,58 @@ if (-not (Test-Path $jar)) { throw "Install failed: $jar was not saved" }
 Write-Host "Saved to $dest"
 
 # 3) Check Java 21, install it with winget if missing or too old
+# java -version writes to stderr; with ErrorActionPreference Stop that becomes a
+# terminating NativeCommandError, so the check runs with Continue + try/catch.
 function Get-JavaMajor {
-  $j = Get-Command java -ErrorAction SilentlyContinue
-  if (-not $j) { return 0 }
-  $line = (& java -version 2>&1 | Select-Object -First 1).ToString()
-  if ($line -match '"(\d+)') { return [int]$Matches[1] }
-  return 0
+  param([string]$JavaExe = "java")
+  $prev = $ErrorActionPreference
+  try {
+    $ErrorActionPreference = "Continue"
+    if ($JavaExe -eq "java" -and -not (Get-Command java -ErrorAction SilentlyContinue)) { return 0 }
+    $out = & $JavaExe -version 2>&1 | ForEach-Object { $_.ToString() }
+    $line = $out | Select-Object -First 1
+    if (-not $line) { return 0 }
+    if ($line -match '"1\.(\d+)') { return [int]$Matches[1] }
+    if ($line -match '"(\d+)') { return [int]$Matches[1] }
+    return 0
+  } catch {
+    return 0
+  } finally {
+    $ErrorActionPreference = $prev
+  }
 }
-if ((Get-JavaMajor) -lt 21) {
-  Write-Host "Installing Java 21 (Temurin) via winget..."
+function Find-Javaw21 {
+  $roots = @("$env:LOCALAPPDATA\Programs\Eclipse Adoptium", "$env:ProgramFiles\Eclipse Adoptium")
+  foreach ($root in $roots) {
+    if (-not (Test-Path $root)) { continue }
+    $cands = Get-ChildItem -Path $root -Filter "javaw.exe" -Recurse -ErrorAction SilentlyContinue |
+      Sort-Object FullName -Descending
+    foreach ($cand in $cands) {
+      $javaExe = Join-Path $cand.Directory.FullName "java.exe"
+      if ((Test-Path $javaExe) -and (Get-JavaMajor $javaExe) -ge 21) { return $cand.FullName }
+    }
+  }
+  $cmd = Get-Command javaw -ErrorAction SilentlyContinue
+  if ($cmd) {
+    $javaExe = Join-Path (Split-Path $cmd.Source) "java.exe"
+    if ((Test-Path $javaExe) -and (Get-JavaMajor $javaExe) -ge 21) { return $cmd.Source }
+  }
+  return $null
+}
+$javaMajor = Get-JavaMajor
+Write-Host "Detected Java major version: $javaMajor"
+if ($javaMajor -lt 21) {
+  Write-Host "Java 21 is required. Installing Temurin JDK 21 via winget..."
   $winget = Get-Command winget -ErrorAction SilentlyContinue
   if (-not $winget) { throw "winget not found. Install Java 21 from https://adoptium.net then run this command again." }
+  $prev = $ErrorActionPreference
+  $ErrorActionPreference = "Continue"
   winget install --id EclipseAdoptium.Temurin.21.JDK --scope user --accept-source-agreements --accept-package-agreements
+  $ErrorActionPreference = $prev
   $env:Path = [Environment]::GetEnvironmentVariable("Path", "Machine") + ";" + [Environment]::GetEnvironmentVariable("Path", "User")
 }
-$javaw = (Get-Command javaw -ErrorAction SilentlyContinue).Source
-if (-not $javaw) {
-  $cand = Get-ChildItem -Path "$env:LOCALAPPDATA\Programs\Eclipse Adoptium", "$env:ProgramFiles\Eclipse Adoptium" -Filter "javaw.exe" -Recurse -ErrorAction SilentlyContinue | Select-Object -First 1
-  if ($cand) { $javaw = $cand.FullName }
-}
-if (-not $javaw) { throw "javaw.exe not found after Java install. Restart PowerShell and run the command again." }
+$javaw = Find-Javaw21
+if (-not $javaw) { throw "Java 21 javaw.exe not found after install. Restart PowerShell and run the command again." }
 Write-Host "Java OK: $javaw"
 
 # 4) Desktop + Start Menu shortcuts named X LAUNCHER
