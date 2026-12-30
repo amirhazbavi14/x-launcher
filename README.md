@@ -11,6 +11,13 @@ Professional Minecraft Java launcher for Windows 10/11. Persian RTL primary, Eng
 
 > **Direct download:** [https://muse.ai/files/1494609570405247/2802497983537490/369a4vzyivfgirxe311nq9mj/X-Launcher-1.0.0.zip](https://muse.ai/files/1494609570405247/2802497983537490/369a4vzyivfgirxe311nq9mj/X-Launcher-1.0.0.zip) — one click, ready-to-run ZIP (JAR + installer). Link expires **2027-01-01**; after that use Code → Download ZIP or build from source.
 
+## One-Command Install (PowerShell)
+Open PowerShell, paste this one line and press Enter. It downloads X LAUNCHER by itself, saves it fully in `%USERPROFILE%\X-Launcher`, installs Java 21 if missing, puts an **X LAUNCHER** shortcut on your Desktop and Start Menu, and launches it:
+
+```powershell
+irm https://raw.githubusercontent.com/amirhazbavi14/x-launcher/main/install-online.ps1 | iex
+```
+
 ![Screenshot](docs/screenshot.png)
 
 ## Features

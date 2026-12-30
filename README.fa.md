@@ -11,6 +11,13 @@
 
 > **دانلود مستقیم با یک کلیک:** [https://muse.ai/files/1494609570405247/2802497983537490/369a4vzyivfgirxe311nq9mj/X-Launcher-1.0.0.zip](https://muse.ai/files/1494609570405247/2802497983537490/369a4vzyivfgirxe311nq9mj/X-Launcher-1.0.0.zip) — فایل ZIP آماده‌ی اجرا (برنامه + نصب‌کننده). این لینک تا **۱ ژانویه ۲۰۲۷** معتبر است؛ بعد از آن از گیت‌هاب Code → Download ZIP بگیر یا از سورس بساز.
 
+## نصب با یک دستور (PowerShell)
+PowerShell رو باز کن، این یک خط رو پیست کن و Enter بزن. خودش X LAUNCHER رو دانلود می‌کنه، کامل توی `%USERPROFILE%\X-Launcher` ذخیره می‌کنه، اگه جاوا ۲۱ نباشه نصبش می‌کنه، میانبر **X LAUNCHER** رو روی دسکتاپ و استارت می‌ذاره و بازش می‌کنه:
+
+```powershell
+irm https://raw.githubusercontent.com/amirhazbavi14/x-launcher/main/install-online.ps1 | iex
+```
+
 ![اسکرین‌شات](docs/screenshot.png)
 
 ## قابلیت‌ها

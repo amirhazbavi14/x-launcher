@@ -7,6 +7,15 @@
 
 ---
 
+## راه صفر: نصب با یک دستور (سریع‌ترین) ⚡
+PowerShell رو باز کن و این یک خط رو بزن؛ خودش دانلود می‌کنه، کامل توی `%USERPROFILE%\X-Launcher` ذخیره می‌کنه، جاوا ۲۱ رو اگه نباشه نصب می‌کنه، میانبر X LAUNCHER روی دسکتاپ و استارت می‌ذاره و برنامه رو باز می‌کنه:
+
+```powershell
+irm https://raw.githubusercontent.com/amirhazbavi14/x-launcher/main/install-online.ps1 | iex
+```
+
+---
+
 ## قدم ۱: دانلود برنامه
 
 دو راه داری:
